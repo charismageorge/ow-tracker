@@ -154,6 +154,10 @@
                     <div>
                         <h3 class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-3 flex items-center justify-between">
                             <span>本期位置英雄火力拆解</span>
+                            <div class="flex items-center gap-1.5 normal-case tracking-normal">
+                                <button onclick="setHeroSort('time_played')" id="sort-time_played" class="role-btn active px-2.5 py-1 rounded-lg border text-[11px] font-bold transition-all">按时长</button>
+                                <button onclick="setHeroSort('win_rate')" id="sort-win_rate" class="role-btn px-2.5 py-1 rounded-lg border text-[11px] font-bold transition-all">按胜率</button>
+                            </div>
                         </h3>
                         <div class="overflow-x-auto rounded-xl border border-white/10 bg-black/20">
                             <table class="w-full text-left text-sm text-slate-300">
@@ -195,6 +199,8 @@
     <script>
       let globalTeamData = [];
       let currentPlayerInfo = null; // 记录当前弹窗选中的玩家信息
+      let currentRole = 'damage';
+      let currentHeroSort = 'time_played';
       let radarChartInstance = null;
 
 
@@ -393,8 +399,19 @@
       }
 
 
+      function setHeroSort(sortBy) {
+          currentHeroSort = sortBy;
+          ['time_played', 'win_rate'].forEach(s => {
+              const btn = document.getElementById(`sort-${s}`);
+              if (btn) btn.classList.toggle('active', s === sortBy);
+          });
+          if (currentPlayerInfo) selectRole(currentRole);
+      }
+
+
       // 🌟 V2.7 核心：一拆三位置数据渲染
       function selectRole(role) {
+          currentRole = role;
           // 切换按钮高亮
           ['tank', 'damage', 'support'].forEach(r => {
               if (r === role) {
@@ -431,8 +448,18 @@
           drawRadarChart(stats);
 
 
-          // 过滤下方表格，只显示该位置英雄
-          const filteredHeroes = currentPlayerInfo.heroes.filter(h => h.role === role);
+          // 过滤下方表格，只显示该位置英雄并按所选维度排序
+          const filteredHeroes = currentPlayerInfo.heroes
+              .filter(h => h.role === role)
+              .sort((a, b) => {
+                  if (currentHeroSort === 'win_rate') {
+                      const wrA = safeDiv(a.wins, a.wins + a.losses);
+                      const wrB = safeDiv(b.wins, b.wins + b.losses);
+                      if (wrB !== wrA) return wrB - wrA;
+                      if (b.wins !== a.wins) return b.wins - a.wins;
+                  }
+                  return b.time_played - a.time_played;
+              });
           const tbody = document.getElementById('modalHeroTable');
           tbody.innerHTML = '';
           filteredHeroes.forEach(h => {

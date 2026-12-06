@@ -3,12 +3,13 @@ import json
 import os
 from datetime import datetime, timedelta, timezone as dt_timezone
 from contextlib import asynccontextmanager
+from typing import Annotated, Literal
 import subprocess
 
 
 import httpx
 from apscheduler.schedulers.background import BackgroundScheduler
-from fastapi import FastAPI
+from fastapi import FastAPI, Query
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles  # 👈 新增引入
 
@@ -219,8 +220,40 @@ def calc_delta(b, a):
     }
 
 
+# --- 英雄胜率与排序 ---
+def calc_hero_win_rate(hero_stat: dict) -> float:
+    wins = hero_stat.get("wins", 0)
+    losses = hero_stat.get("losses", 0)
+    total_games = wins + losses
+    if total_games <= 0:
+        return 0.0
+    return wins / total_games
+
+
+def sort_hero_deltas(hero_deltas: list[dict], sort_by: str = "time_played") -> list[dict]:
+    if sort_by == "time_played":
+        return sorted(hero_deltas, key=lambda x: x.get("time_played", 0), reverse=True)
+    if sort_by == "win_rate":
+        return sorted(
+            hero_deltas,
+            key=lambda x: (
+                calc_hero_win_rate(x),
+                x.get("wins", 0),
+                x.get("time_played", 0),
+            ),
+            reverse=True,
+        )
+    raise ValueError(f"Unsupported sort_by: {sort_by}")
+
+
 @app.get("/api/report/{days}")
-def get_team_report(days: int = 7):
+def get_team_report(
+    days: int = 7,
+    sort_by: Annotated[
+        Literal["time_played", "win_rate"],
+        Query(description="英雄列表排序方式：time_played（按游玩时长）或 win_rate（按胜率）"),
+    ] = "time_played",
+):
     target_time = (datetime.now(dt_timezone.utc) - timedelta(days=days)).isoformat()
     team_data = []
     player_deltas = {}
@@ -287,9 +320,10 @@ def get_team_report(days: int = 7):
                     hd["hero"] = cn_name
                     hd["hero_en"] = h_name 
                     hd["role"] = role      
+                    hd["win_rate"] = round(calc_hero_win_rate(hd), 4)
                     hero_deltas.append(hd)
                     
-            hero_deltas.sort(key=lambda x: x["time_played"], reverse=True)
+            hero_deltas = sort_hero_deltas(hero_deltas, sort_by=sort_by)
             
             player_deltas[tag] = overall_delta
             
@@ -329,7 +363,7 @@ def get_team_report(days: int = 7):
         awards["应该就没在上班"] = get_winner(lambda d: d["time_played"], reverse=True, min_time=0)
 
 
-    return {"period": days, "players": team_data, "awards": awards}
+    return {"period": days, "sort_by": sort_by, "players": team_data, "awards": awards}
 
 
 # --- 趋势 API ---

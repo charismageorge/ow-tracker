@@ -75,12 +75,32 @@ def mock_player_data(battle_tag, name, avatar, base_time, base_wins, base_losses
 def generate_mock_db(db_path="ow_data.db"):
     print(f"🛠️ 正在生成测试数据库: {db_path} ...")
     
-    # 模拟数据成员
+    # 模拟数据成员（每人配置差异化的每单位增量，便于测试各项“大王”奖项）
     members = [
-        {"tag": "源氏神#1234", "name": "源氏神", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7e74cb2e44cfdc1604a3eb3b4f62083bc701f8d4.png"},
-        {"tag": "保活大王#5678", "name": "保活大王", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/9b3fdcfb17d1cf752c0dfb6c6b840f9de3cba2f3.png"},
-        {"tag": "盾牌猛击#9999", "name": "盾牌猛击", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/20f4c390cb3eb2389d6fbbbe5fca315c2ba54271.png"},
-        {"tag": "爱心天使#8888", "name": "爱心天使", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2a8a7df0cb2e2a0f8bfdfcbce2a2c1409ab44171.png"}
+        {
+            "tag": "源氏神#1234",
+            "name": "源氏神",
+            "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/7e74cb2e44cfdc1604a3eb3b4f62083bc701f8d4.png",
+            "rate": {"time": 600, "wins": 2, "losses": 2, "elims": 40, "assists": 5, "deaths": 25, "damage": 25000, "healing": 0},
+        },
+        {
+            "tag": "保活大王#5678",
+            "name": "保活大王",
+            "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/9b3fdcfb17d1cf752c0dfb6c6b840f9de3cba2f3.png",
+            "rate": {"time": 900, "wins": 4, "losses": 1, "elims": 25, "assists": 15, "deaths": 3, "damage": 12000, "healing": 3000},
+        },
+        {
+            "tag": "盾牌猛击#9999",
+            "name": "盾牌猛击",
+            "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/20f4c390cb3eb2389d6fbbbe5fca315c2ba54271.png",
+            "rate": {"time": 1000, "wins": 1, "losses": 7, "elims": 2, "assists": 5, "deaths": 15, "damage": 20000, "healing": 0},
+        },
+        {
+            "tag": "爱心天使#8888",
+            "name": "爱心天使",
+            "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2a8a7df0cb2e2a0f8bfdfcbce2a2c1409ab44171.png",
+            "rate": {"time": 1500, "wins": 3, "losses": 2, "elims": 20, "assists": 120, "deaths": 10, "damage": 5000, "healing": 45000},
+        },
     ]
     
     conn = sqlite3.connect(db_path)
@@ -95,26 +115,25 @@ def generate_mock_db(db_path="ow_data.db"):
     ''')
     
     now = datetime.now(timezone.utc)
-    one_week_ago = now - timedelta(days=7, hours=1)
-    two_weeks_ago = now - timedelta(days=14, hours=2)
     
     # 为每个玩家写入多条历史快照，用于测试趋势 API
-    for idx, m in enumerate(members):
+    for m in members:
+        r = m["rate"]
         for offset_days in [14, 10, 7, 4, 1, 0]:
             ts = now - timedelta(days=offset_days)
-            # 让时间线性增长
+            # 让时间与战绩按角色特征线性增长
             scale = (14 - offset_days)
             conn.execute("INSERT INTO snapshots (battle_tag, timestamp, raw_data) VALUES (?, ?, ?)",
                          (m["tag"], ts.isoformat(), json.dumps(
                              mock_player_data(m["tag"], m["name"], m["avatar"], 
-                                              base_time=10000 + scale*1000, 
-                                              base_wins=20 + scale*2, 
-                                              base_losses=20 + scale*2, 
-                                              base_elims=200 + scale*30, 
-                                              base_assists=50 + scale*10, 
-                                              base_deaths=100 + scale*15, 
-                                              base_damage=150000 + scale*20000, 
-                                              base_healing=10000 + scale*5000)
+                                              base_time=10000 + scale * r["time"], 
+                                              base_wins=20 + scale * r["wins"], 
+                                              base_losses=20 + scale * r["losses"], 
+                                              base_elims=200 + scale * r["elims"], 
+                                              base_assists=50 + scale * r["assists"], 
+                                              base_deaths=100 + scale * r["deaths"], 
+                                              base_damage=150000 + scale * r["damage"], 
+                                              base_healing=10000 + scale * r["healing"])
                          )))
 
     conn.commit()
