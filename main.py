@@ -15,9 +15,10 @@ from fastapi.staticfiles import StaticFiles  # 👈 新增引入
 
 
 # 核心配置
-APP_VERSION = "V2.8"  # 👈 统一版本号管理
+APP_VERSION = "V2.9"  # 👈 统一版本号管理
 DB_PATH = os.getenv("OW_DB_PATH", "ow_data.db")
 CONFIG_PATH = os.getenv("OW_CONFIG_PATH", "config.json")
+STATIC_DATA_DIR = os.getenv("OW_STATIC_DATA_DIR", "docs/data")
 LOCAL_TZ = "America/Los_Angeles" # 强行锁定加州时间
 
 
@@ -40,7 +41,7 @@ def load_config():
     if os.path.exists(CONFIG_PATH):
         with open(CONFIG_PATH, "r", encoding="utf-8") as f:
             return json.load(f)
-    return {"TEAM_MEMBERS": [], "WXPUSHER_APP_TOKEN": "", "WXPUSHER_UIDS": []}
+    return {"TEAM_MEMBERS": []}
 
 
 scheduler = BackgroundScheduler(timezone=LOCAL_TZ)
@@ -109,18 +110,183 @@ def fetch_and_save_all_sync():
                 print(f"❌ {tag} 抓取异常: {e}")
 
 
-# --- 微信推送逻辑 (已废弃/移除) ---
-# 后续版本采用纯静态 GitHub Pages 归档方案，不再需要微信推送。
+# --- V2.9 个人 PR 检测、历史归档与获奖统计 ---
+def compute_player_metrics(overall: dict) -> dict:
+    time_played = max(1, overall.get("time_played", 0))
+    wins = overall.get("wins", 0)
+    losses = overall.get("losses", 0)
+    total_games = wins + losses
+    win_rate = round((wins / total_games) * 100, 1) if total_games > 0 else 0.0
+    kda = round((overall.get("elims", 0) + overall.get("assists", 0)) / max(1, overall.get("deaths", 0)), 2)
+    dmg_10 = round((overall.get("damage", 0) / time_played) * 600, 0)
+    heal_10 = round((overall.get("healing", 0) / time_played) * 600, 0)
+    elims_10 = round((overall.get("elims", 0) / time_played) * 600, 1)
+    return {
+        "win_rate": win_rate,
+        "kda": kda,
+        "dmg_10": dmg_10,
+        "heal_10": heal_10,
+        "elims_10": elims_10,
+    }
 
 
-# --- 新增：静态页面导出与 Git 自动推送引擎 ---
+PR_METRIC_LABELS = {
+    "win_rate": "胜率新高",
+    "kda": "KDA 新高",
+    "dmg_10": "场均伤害新高",
+    "heal_10": "场均治疗新高",
+    "elims_10": "场均消灭新高",
+}
+
+
+def detect_player_prs(
+    team_data: list[dict],
+    history_dir: str = "docs/data/history",
+    current_date: str | None = None,
+    min_time: int = 600,
+) -> dict[str, list[dict]]:
+    """对比历史归档，检测每位玩家本周刷新的个人最佳纪录（PR）。"""
+    best_by_player: dict[str, dict[str, float]] = {}
+
+    if os.path.isdir(history_dir):
+        for fname in sorted(os.listdir(history_dir)):
+            if not fname.endswith(".json"):
+                continue
+            date_key = fname[:-5]
+            if current_date and date_key == current_date:
+                continue
+            fpath = os.path.join(history_dir, fname)
+            try:
+                with open(fpath, "r", encoding="utf-8") as f:
+                    hist = json.load(f)
+            except Exception:
+                continue
+            for p in hist.get("players", []):
+                if not p.get("has_delta") or not p.get("overall"):
+                    continue
+                if p["overall"].get("time_played", 0) < min_time:
+                    continue
+                tag = p.get("battle_tag")
+                if not tag:
+                    continue
+                m = compute_player_metrics(p["overall"])
+                prev = best_by_player.setdefault(tag, {})
+                for k, v in m.items():
+                    if k not in prev or v > prev[k]:
+                        prev[k] = v
+
+    prs_by_player: dict[str, list[dict]] = {}
+    for p in team_data:
+        tag = p.get("battle_tag")
+        if not tag:
+            continue
+        if not p.get("has_delta") or not p.get("overall") or p["overall"].get("time_played", 0) < min_time:
+            prs_by_player[tag] = []
+            continue
+        prev_best = best_by_player.get(tag)
+        if not prev_best:
+            prs_by_player[tag] = []
+            continue
+        curr_metrics = compute_player_metrics(p["overall"])
+        player_prs = []
+        for k, label in PR_METRIC_LABELS.items():
+            curr_val = curr_metrics[k]
+            prev_val = prev_best.get(k, 0)
+            if curr_val > prev_val and curr_val > 0:
+                player_prs.append({
+                    "metric": k,
+                    "label": label,
+                    "value": curr_val,
+                    "previous_best": prev_val,
+                })
+        prs_by_player[tag] = player_prs
+
+    return prs_by_player
+
+
+def compute_award_history(history_dir: str = "docs/data/history") -> dict[str, dict]:
+    """统计历史所有归档周报中每位玩家的获奖总次数及各奖项次数。"""
+    counts: dict[str, dict] = {}
+    if not os.path.isdir(history_dir):
+        return counts
+
+    for fname in sorted(os.listdir(history_dir)):
+        if not fname.endswith(".json"):
+            continue
+        fpath = os.path.join(history_dir, fname)
+        try:
+            with open(fpath, "r", encoding="utf-8") as f:
+                report = json.load(f)
+        except Exception:
+            continue
+
+        for award_name, val in report.get("awards", {}).items():
+            winner = val.get("winner") if isinstance(val, dict) else val
+            if not winner or winner.startswith("无"):
+                continue
+            entry = counts.setdefault(winner, {"total": 0, "awards": {}})
+            entry["total"] += 1
+            entry["awards"][award_name] = entry["awards"].get(award_name, 0) + 1
+
+    return dict(sorted(counts.items(), key=lambda x: x[1]["total"], reverse=True))
+
+
+def save_static_report(
+    report_data: dict,
+    data_dir: str = STATIC_DATA_DIR,
+    report_date: str | None = None,
+) -> dict:
+    """导出 latest.json、按日期归档至 history/ 并更新 index.json 索引与历史获奖统计。"""
+    report_date = report_date or datetime.now().strftime("%Y-%m-%d")
+    history_dir = os.path.join(data_dir, "history")
+    os.makedirs(history_dir, exist_ok=True)
+
+    report_data["version"] = APP_VERSION
+    report_data["generated_at"] = report_date
+
+    # 结合历史归档计算个人 PR 突破
+    prs_map = detect_player_prs(report_data.get("players", []), history_dir=history_dir, current_date=report_date)
+    for p in report_data.get("players", []):
+        p["prs"] = prs_map.get(p.get("battle_tag", ""), [])
+
+    # 写入当日历史归档
+    history_file = os.path.join(history_dir, f"{report_date}.json")
+    with open(history_file, "w", encoding="utf-8") as f:
+        json.dump(report_data, f, ensure_ascii=False, indent=2)
+
+    # 重建历史索引与历史获奖榜
+    reports_index = []
+    for fname in sorted(os.listdir(history_dir), reverse=True):
+        if not fname.endswith(".json"):
+            continue
+        d_str = fname[:-5]
+        reports_index.append({
+            "date": d_str,
+            "file": f"history/{fname}",
+        })
+
+    award_history = compute_award_history(history_dir=history_dir)
+    index_payload = {
+        "latest": report_date,
+        "version": APP_VERSION,
+        "reports": reports_index,
+        "award_history": award_history,
+    }
+    with open(os.path.join(data_dir, "index.json"), "w", encoding="utf-8") as f:
+        json.dump(index_payload, f, ensure_ascii=False, indent=2)
+
+    report_data["award_history"] = award_history
+    with open(os.path.join(data_dir, "latest.json"), "w", encoding="utf-8") as f:
+        json.dump(report_data, f, ensure_ascii=False, indent=2)
+
+    return index_payload
+
+
+# --- 静态页面导出与 Git 自动推送引擎 ---
 def export_and_push_static():
     print(f"[{datetime.now()}] 📦 开始打包生成静态周报...")
     report_data = get_team_report(days=7)
-    
-    os.makedirs("docs/data", exist_ok=True)
-    with open("docs/data/latest.json", "w", encoding="utf-8") as f:
-        json.dump(report_data, f, ensure_ascii=False)
+    save_static_report(report_data, data_dir=STATIC_DATA_DIR)
         
     print(f"[{datetime.now()}] 🚀 开始推送到 GitHub Pages...")
     
@@ -246,6 +412,55 @@ def sort_hero_deltas(hero_deltas: list[dict], sort_by: str = "time_played") -> l
     raise ValueError(f"Unsupported sort_by: {sort_by}")
 
 
+# --- V2.9 评选引擎：返回第一名、第二名、差距与“惊天优势”判定 ---
+def compute_award_v2(player_deltas: dict, metric_fn, reverse: bool = False, min_time: int = 600) -> dict:
+    candidates = {
+        t: metric_fn(t, d)
+        for t, d in player_deltas.items()
+        if d.get("time_played", 0) >= min_time
+    }
+    if not candidates:
+        return {
+            "winner": "无（未满足出场时长）",
+            "winner_value": 0,
+            "runner_up": None,
+            "runner_up_value": None,
+            "diff": 0,
+            "is_crushing": False,
+        }
+
+    sorted_candidates = sorted(candidates.items(), key=lambda x: x[1], reverse=reverse)
+    winner_tag, winner_val = sorted_candidates[0]
+
+    if len(sorted_candidates) == 1:
+        return {
+            "winner": winner_tag,
+            "winner_value": round(winner_val, 2),
+            "runner_up": None,
+            "runner_up_value": None,
+            "diff": 0,
+            "is_crushing": False,
+        }
+
+    runner_tag, runner_val = sorted_candidates[1]
+    diff = abs(winner_val - runner_val)
+
+    is_crushing = False
+    if runner_val > 0 and (diff / runner_val) > 0.3:
+        is_crushing = True
+    elif runner_val == 0 and winner_val > 0:
+        is_crushing = True
+
+    return {
+        "winner": winner_tag,
+        "winner_value": round(winner_val, 2),
+        "runner_up": runner_tag,
+        "runner_up_value": round(runner_val, 2),
+        "diff": round(diff, 2),
+        "is_crushing": is_crushing,
+    }
+
+
 @app.get("/api/report/{days}")
 def get_team_report(
     days: int = 7,
@@ -341,29 +556,83 @@ def get_team_report(
             })
 
 
-    # 颁发大王
+    # V2.9 颁发大王（含第一名、第二名、差距与“惊天优势”判定）
     awards = {}
     if player_deltas:
-        def get_winner(metric_fn, reverse=False, min_time=600):
-            candidates = {t: metric_fn(d) for t, d in player_deltas.items() if d["time_played"] >= min_time}
-            if not candidates: return "无（未满足出场时长）"
-            return sorted(candidates.items(), key=lambda x: x[1], reverse=reverse)[0][0]
+        heroes_by_tag = {p["battle_tag"]: p.get("heroes", []) for p in team_data if p.get("has_delta")}
+
+        def get_hero_pool_size(tag: str) -> int:
+            return sum(1 for h in heroes_by_tag.get(tag, []) if h.get("time_played", 0) >= 1200)
+
+        def get_one_trick_ratio(tag: str) -> float:
+            heroes = heroes_by_tag.get(tag, [])
+            total_t = sum(h.get("time_played", 0) for h in heroes)
+            if total_t <= 0:
+                return 0.0
+            return max(h.get("time_played", 0) for h in heroes) / total_t
+
+        awards["狗运小子（最佳胜率）"] = compute_award_v2(
+            player_deltas, lambda t, d: d["wins"] / max(1, d["wins"] + d["losses"]), reverse=True
+        )
+        awards["确实是会保活大王"] = compute_award_v2(
+            player_deltas, lambda t, d: (d["deaths"] / max(1, d["time_played"])) * 600, reverse=False
+        )
+        awards["最爱回家大王"] = compute_award_v2(
+            player_deltas, lambda t, d: (d["deaths"] / max(1, d["time_played"])) * 600, reverse=True
+        )
+        awards["本周小天使"] = compute_award_v2(
+            player_deltas, lambda t, d: (d["healing"] / max(1, d["time_played"])) * 600, reverse=True
+        )
+        awards["伤害确实是打满了大王"] = compute_award_v2(
+            player_deltas, lambda t, d: (d["damage"] / max(1, d["time_played"])) * 600, reverse=True
+        )
+        awards["真正的团队核心奉献之神"] = compute_award_v2(
+            player_deltas, lambda t, d: ((d["elims"] + d["assists"]) / max(1, d["time_played"])) * 600, reverse=True
+        )
+        awards["传奇刮痧大王"] = compute_award_v2(
+            player_deltas, lambda t, d: d["damage"] / max(1, d["elims"]), reverse=True
+        )
+        awards["人头狗"] = compute_award_v2(
+            player_deltas, lambda t, d: d["damage"] / max(1, d["elims"]), reverse=False
+        )
+        awards["真·杀意很大"] = compute_award_v2(
+            player_deltas, lambda t, d: (d["elims"] / max(1, d["time_played"])) * 600, reverse=True
+        )
+        awards["可能真的要等ELO了"] = compute_award_v2(
+            player_deltas, lambda t, d: d["losses"], reverse=True
+        )
+        awards["应该就没在上班"] = compute_award_v2(
+            player_deltas, lambda t, d: d["time_played"], reverse=True, min_time=0
+        )
+        # V2.9 新增奖项
+        awards["英雄池深似大海奖"] = compute_award_v2(
+            player_deltas, lambda t, d: get_hero_pool_size(t), reverse=True
+        )
+        awards["绝活哥（最专一）"] = compute_award_v2(
+            player_deltas, lambda t, d: get_one_trick_ratio(t), reverse=True
+        )
+
+    history_dir = os.path.join(STATIC_DATA_DIR, "history")
+    prs_map = detect_player_prs(team_data, history_dir=history_dir)
+    for p in team_data:
+        p["prs"] = prs_map.get(p.get("battle_tag", ""), [])
+
+    return {
+        "version": APP_VERSION,
+        "period": days,
+        "sort_by": sort_by,
+        "players": team_data,
+        "awards": awards,
+    }
 
 
-        awards["狗运小子（最佳胜率）"] = get_winner(lambda d: d["wins"] / max(1, d["wins"]+d["losses"]), reverse=True)
-        awards["确实是会保活大王"] = get_winner(lambda d: (d["deaths"] / d["time_played"]) * 600, reverse=False)
-        awards["最爱回家大王"] = get_winner(lambda d: (d["deaths"] / d["time_played"]) * 600, reverse=True)
-        awards["本周小天使"] = get_winner(lambda d: (d["healing"] / d["time_played"]) * 600, reverse=True)
-        awards["伤害确实是打满了大王"] = get_winner(lambda d: (d["damage"] / d["time_played"]) * 600, reverse=True)
-        awards["真正的团队核心奉献之神"] = get_winner(lambda d: ((d["elims"] + d["assists"]) / d["time_played"]) * 600, reverse=True)
-        awards["传奇刮痧大王"] = get_winner(lambda d: d["damage"] / max(1, d["elims"]), reverse=True)
-        awards["人头狗"] = get_winner(lambda d: d["damage"] / max(1, d["elims"]), reverse=False)
-        awards["真·杀意很大"] = get_winner(lambda d: (d["elims"] / d["time_played"]) * 600, reverse=True)
-        awards["可能真的要等ELO了"] = get_winner(lambda d: d["losses"], reverse=True)
-        awards["应该就没在上班"] = get_winner(lambda d: d["time_played"], reverse=True, min_time=0)
-
-
-    return {"period": days, "sort_by": sort_by, "players": team_data, "awards": awards}
+@app.get("/api/history")
+def get_report_history():
+    index_path = os.path.join(STATIC_DATA_DIR, "index.json")
+    if os.path.exists(index_path):
+        with open(index_path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    return {"latest": None, "version": APP_VERSION, "reports": [], "award_history": {}}
 
 
 # --- 趋势 API ---

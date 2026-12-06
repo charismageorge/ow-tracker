@@ -1,1 +1,1384 @@
-{"period": 7, "players": [{"battle_tag": "BB8-11736", "summary": {"username": "BB8", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/f2daf9110711d0d1dc18bd298eaa992474b016250531961268b90da793d77903.png", "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2fe0e79a1550ad8e73ae4ab0df25c466a3227cf5119ca4e9769f52dab85d8fb8.png", "title": "Unrelenting Hero", "endorsement": {"level": 4, "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"}, "competitive": {"pc": {"season": 25, "tank": null, "damage": {"division": "master", "tier": 5, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/offense.0f3b26f08388747909719cb6f8940d0b4683039e.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_MasterTier.d5994999a94e84aeff892ddc2df4019afe41bf59.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"}, "support": {"division": "emerald", "tier": 5, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"}, "open": {"division": "diamond", "tier": 4, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/open.a7d409c5697a3b4f179bfa34a209fd833c2ba6e8.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_DiamondTier.bc8c5d6005f916c62c51728087aeb26f4facaa9b.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_4.a86ba72795dcef9e04b6346163d3369eec13393f.png"}}, "console": null}, "last_updated_at": 1794470533}, "has_delta": false}, {"battle_tag": "BouncyKnight-1179760", "summary": {"username": "BouncyKnight", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/f3912b88f885f0b5af8091477bd15ae44373669d83b919aeb514384e951c83b1.png", "namecard": null, "title": ":3", "endorsement": {"level": 5, "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/5.47a76a6a547ef91d729ae62c21aa0d0ba5487aed.svg#icon"}, "competitive": {"pc": {"season": 24, "tank": null, "damage": null, "support": null, "open": null}, "console": null}, "last_updated_at": null}, "has_delta": false}, {"battle_tag": "DoubleX-11153", "summary": {"username": "DoubleX", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/f34b8d41e633d1f6412eebee66ac7045e68b14510e5b4891ae82e3e5ff202e37.png", "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/9042aec45f1bc50d64e0cdf0caa8e95e774d11f836cf24dcf2f7290d7dde2625.png", "title": "Headliner", "endorsement": {"level": 5, "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/5.47a76a6a547ef91d729ae62c21aa0d0ba5487aed.svg#icon"}, "competitive": {"pc": {"season": 25, "tank": null, "damage": {"division": "platinum", "tier": 2, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/offense.0f3b26f08388747909719cb6f8940d0b4683039e.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_2.0e5d1cfda796f7b4362ef2ffa8a1053c20afa5af.png"}, "support": null, "open": null}, "console": null}, "last_updated_at": 1794125162}, "has_delta": false}, {"battle_tag": "George666-11942", "summary": {"username": "George666", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1dccf1720c4cead8b26fc031b1e547f954e15ee87dd792976be8dd168eeb1bfd.png", "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/19954780588f60f841203363e8bd76b9f85cde9fa51d463f5803cb21edcddfb0.png", "title": "Double Agent", "endorsement": {"level": 4, "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"}, "competitive": {"pc": {"season": 25, "tank": {"division": "platinum", "tier": 3, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/tank.e363265db45af83a0a5613072d7a888b1bf8a5b5.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_3.e9d892e479ca14e5543e71762459d11674504ed0.png"}, "damage": null, "support": {"division": "platinum", "tier": 3, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_3.e9d892e479ca14e5543e71762459d11674504ed0.png"}, "open": null}, "console": null}, "last_updated_at": 1796458255}, "has_delta": true, "overall": {"time_played": 8576, "wins": 7, "losses": 10, "elims": 193, "assists": 12, "deaths": 79, "damage": 152263, "healing": 54275}, "role_stats": {"tank": {"time_played": 3888, "elims": 112, "deaths": 33, "damage": 98668, "healing": 13165, "assists": 2}, "damage": {"time_played": 3024, "elims": 63, "deaths": 31, "damage": 46944, "healing": 11013, "assists": 0}, "support": {"time_played": 1664, "elims": 18, "deaths": 15, "damage": 6651, "healing": 30097, "assists": 10}}, "heroes": [{"time_played": 2894, "wins": 3, "losses": 2, "elims": 94, "assists": 0, "deaths": 23, "damage": 53517, "healing": 12915, "hero": "温斯顿", "hero_en": "winston", "role": "tank"}, {"time_played": 1279, "wins": 1, "losses": 2, "elims": 29, "assists": 0, "deaths": 15, "damage": 19298, "healing": 110, "hero": "死怨", "hero_en": "shion", "role": "damage"}, {"time_played": 1050, "wins": 1, "losses": 1, "elims": 10, "assists": 10, "deaths": 6, "damage": 3992, "healing": 21875, "hero": "雾子", "hero_en": "kiriko", "role": "support"}, {"time_played": 915, "wins": 1, "losses": 1, "elims": 17, "assists": 2, "deaths": 10, "damage": 43400, "healing": 0, "hero": "西格玛", "hero_en": "sigma", "role": "tank"}, {"time_played": 749, "wins": 2, "losses": 0, "elims": 15, "assists": 0, "deaths": 5, "damage": 7420, "healing": 10619, "hero": "朱诺", "hero_en": "juno", "role": "damage"}, {"time_played": 467, "wins": 0, "losses": 1, "elims": 11, "assists": 0, "deaths": 4, "damage": 13095, "healing": 284, "hero": "堡垒", "hero_en": "bastion", "role": "damage"}, {"time_played": 467, "wins": 0, "losses": 1, "elims": 7, "assists": 0, "deaths": 6, "damage": 6358, "healing": 0, "hero": "索杰恩", "hero_en": "sojourn", "role": "damage"}, {"time_played": 320, "wins": 0, "losses": 1, "elims": 0, "assists": 0, "deaths": 4, "damage": 932, "healing": 4399, "hero": "花男", "hero_en": "lifeweaver", "role": "support"}, {"time_played": 294, "wins": 1, "losses": 0, "elims": 8, "assists": 0, "deaths": 5, "damage": 1727, "healing": 3823, "hero": "卢西奥", "hero_en": "lucio", "role": "support"}, {"time_played": 79, "wins": 0, "losses": 0, "elims": 1, "assists": 0, "deaths": 0, "damage": 1751, "healing": 250, "hero": "破坏球", "hero_en": "wrecking-ball", "role": "tank"}, {"time_played": 59, "wins": 0, "losses": 1, "elims": 1, "assists": 0, "deaths": 1, "damage": 773, "healing": 0, "hero": "阿三", "hero_en": "symmetra", "role": "damage"}, {"time_played": 3, "wins": 0, "losses": 0, "elims": 0, "assists": 0, "deaths": 0, "damage": 0, "healing": 0, "hero": "埃姆雷", "hero_en": "emre", "role": "damage"}], "vods": []}, {"battle_tag": "HarryOtter-11657", "summary": {"username": "HarryOtter", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/32cfc007cde935e4ad09501c0d8255147b64f1c8d41c608b9ed1b56b2672bc33.png", "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/077168006ac4f87d1a9338b0278e0ada84064d3e42319b238173d84af26af6b2.png", "title": "Femme Fatale", "endorsement": {"level": 4, "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"}, "competitive": {"pc": {"season": 25, "tank": null, "damage": null, "support": {"division": "emerald", "tier": 5, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"}, "open": null}, "console": null}, "last_updated_at": 1796458252}, "has_delta": true, "overall": {"time_played": 8574, "wins": 7, "losses": 10, "elims": 173, "assists": 18, "deaths": 92, "damage": 112613, "healing": 100043}, "role_stats": {"tank": {"time_played": 0, "elims": 0, "deaths": 0, "damage": 0, "healing": 0, "assists": 0}, "damage": {"time_played": 4545, "elims": 89, "deaths": 50, "damage": 76423, "healing": 45135, "assists": 0}, "support": {"time_played": 4029, "elims": 84, "deaths": 42, "damage": 36190, "healing": 54908, "assists": 18}}, "heroes": [{"time_played": 2525, "wins": 0, "losses": 5, "elims": 24, "assists": 0, "deaths": 32, "damage": 22778, "healing": 45135, "hero": "瑞希", "hero_en": "mizuki", "role": "damage"}, {"time_played": 2145, "wins": 3, "losses": 1, "elims": 66, "assists": 0, "deaths": 20, "damage": 22214, "healing": 33687, "hero": "莫伊拉", "hero_en": "moira", "role": "support"}, {"time_played": 2020, "wins": 4, "losses": 0, "elims": 65, "assists": 0, "deaths": 18, "damage": 53645, "healing": 0, "hero": "希拉", "hero_en": "sierra", "role": "damage"}, {"time_played": 824, "wins": 0, "losses": 1, "elims": 11, "assists": 11, "deaths": 12, "damage": 6845, "healing": 7342, "hero": "安娜", "hero_en": "ana", "role": "support"}, {"time_played": 595, "wins": 1, "losses": 1, "elims": 6, "assists": 5, "deaths": 4, "damage": 5121, "healing": 8453, "hero": "和尚", "hero_en": "zenyatta", "role": "support"}, {"time_played": 387, "wins": 0, "losses": 1, "elims": 1, "assists": 0, "deaths": 4, "damage": 2010, "healing": 5407, "hero": "雾子", "hero_en": "kiriko", "role": "support"}, {"time_played": 78, "wins": 0, "losses": 1, "elims": 0, "assists": 2, "deaths": 2, "damage": 0, "healing": 19, "hero": "天使", "hero_en": "mercy", "role": "support"}], "vods": [{"title": "瑞希大王复盘", "hero": "瑞希", "map": "霓虹枢纽（防）", "url": "https://www.bilibili.com/video/BV1UYbf6dEZJ/?spm_id_from=333.1387.homepage.video_card.click&vd_source=fb8d61fa3e166e50e3f97c7d3d8fc654"}]}, {"battle_tag": "Joker-229161", "summary": {"username": "Joker", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/07ee5f56c443b48f2a622c9830c7c2f9d08b8927b2891962c288ab38e2434181.png", "namecard": null, "title": "Claw Machine Pro", "endorsement": {"level": 4, "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"}, "competitive": {"pc": {"season": 25, "tank": {"division": "emerald", "tier": 2, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/tank.e363265db45af83a0a5613072d7a888b1bf8a5b5.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_2.0e5d1cfda796f7b4362ef2ffa8a1053c20afa5af.png"}, "damage": {"division": "diamond", "tier": 5, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/offense.0f3b26f08388747909719cb6f8940d0b4683039e.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_DiamondTier.bc8c5d6005f916c62c51728087aeb26f4facaa9b.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"}, "support": {"division": "master", "tier": 5, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_MasterTier.d5994999a94e84aeff892ddc2df4019afe41bf59.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"}, "open": null}, "console": null}, "last_updated_at": null}, "has_delta": true, "overall": {"time_played": 13385, "wins": 15, "losses": 11, "elims": 416, "assists": 15, "deaths": 162, "damage": 334524, "healing": 33945}, "role_stats": {"tank": {"time_played": 3978, "elims": 137, "deaths": 26, "damage": 122537, "healing": 13433, "assists": 8}, "damage": {"time_played": 8206, "elims": 263, "deaths": 121, "damage": 196599, "healing": 6795, "assists": 6}, "support": {"time_played": 1201, "elims": 16, "deaths": 15, "damage": 15388, "healing": 13717, "assists": 1}}, "heroes": [{"time_played": 2256, "wins": 2, "losses": 2, "elims": 85, "assists": 0, "deaths": 31, "damage": 48098, "healing": 586, "hero": "卡西迪", "hero_en": "cassidy", "role": "damage"}, {"time_played": 2021, "wins": 4, "losses": 0, "elims": 82, "assists": 8, "deaths": 10, "damage": 65208, "healing": 0, "hero": "西格玛", "hero_en": "sigma", "role": "tank"}, {"time_played": 1312, "wins": 0, "losses": 2, "elims": 46, "assists": 0, "deaths": 9, "damage": 43566, "healing": 10477, "hero": "渣客女王", "hero_en": "junker-queen", "role": "tank"}, {"time_played": 913, "wins": 1, "losses": 1, "elims": 23, "assists": 0, "deaths": 17, "damage": 16310, "healing": 50, "hero": "死怨", "hero_en": "shion", "role": "damage"}, {"time_played": 807, "wins": 0, "losses": 2, "elims": 24, "assists": 0, "deaths": 11, "damage": 17912, "healing": 0, "hero": "法鸡", "hero_en": "pharah", "role": "damage"}, {"time_played": 744, "wins": 2, "losses": 0, "elims": 21, "assists": 0, "deaths": 9, "damage": 16790, "healing": 1453, "hero": "士兵76", "hero_en": "soldier-76", "role": "damage"}, {"time_played": 647, "wins": 0, "losses": 1, "elims": 29, "assists": 0, "deaths": 9, "damage": 20410, "healing": 247, "hero": "堡垒", "hero_en": "bastion", "role": "damage"}, {"time_played": 626, "wins": 1, "losses": 0, "elims": 19, "assists": 3, "deaths": 9, "damage": 42566, "healing": 2127, "hero": "美", "hero_en": "mei", "role": "damage"}, {"time_played": 546, "wins": 1, "losses": 0, "elims": 17, "assists": 0, "deaths": 11, "damage": 7512, "healing": 279, "hero": "斩仇", "hero_en": "vendetta", "role": "damage"}, {"time_played": 516, "wins": 0, "losses": 1, "elims": 7, "assists": 0, "deaths": 7, "damage": 7685, "healing": 7082, "hero": "巴蒂斯特", "hero_en": "baptiste", "role": "support"}, {"time_played": 382, "wins": 0, "losses": 0, "elims": 9, "assists": 1, "deaths": 5, "damage": 5013, "healing": 5046, "hero": "伊拉锐", "hero_en": "illari", "role": "support"}, {"time_played": 303, "wins": 1, "losses": 0, "elims": 12, "assists": 3, "deaths": 3, "damage": 5938, "healing": 0, "hero": "狂鼠", "hero_en": "junkrat", "role": "damage"}, {"time_played": 303, "wins": 0, "losses": 0, "elims": 0, "assists": 0, "deaths": 3, "damage": 2690, "healing": 1589, "hero": "雾子", "hero_en": "kiriko", "role": "support"}, {"time_played": 299, "wins": 0, "losses": 0, "elims": 5, "assists": 0, "deaths": 4, "damage": 4369, "healing": 0, "hero": "艾什", "hero_en": "ashe", "role": "damage"}, {"time_played": 288, "wins": 0, "losses": 0, "elims": 5, "assists": 0, "deaths": 5, "damage": 3469, "healing": 134, "hero": "鼠鼠", "hero_en": "venture", "role": "damage"}, {"time_played": 257, "wins": 0, "losses": 1, "elims": 5, "assists": 0, "deaths": 3, "damage": 5535, "healing": 703, "hero": "末日铁拳", "hero_en": "doomfist", "role": "tank"}, {"time_played": 246, "wins": 0, "losses": 0, "elims": 12, "assists": 0, "deaths": 4, "damage": 5100, "healing": 967, "hero": "死神", "hero_en": "reaper", "role": "damage"}, {"time_played": 231, "wins": 1, "losses": 0, "elims": 4, "assists": 0, "deaths": 0, "damage": 5671, "healing": 1953, "hero": "猪猪", "hero_en": "roadhog", "role": "tank"}, {"time_played": 209, "wins": 1, "losses": 0, "elims": 5, "assists": 0, "deaths": 3, "damage": 3808, "healing": 0, "hero": "托比昂", "hero_en": "torbjorn", "role": "damage"}, {"time_played": 142, "wins": 0, "losses": 0, "elims": 4, "assists": 0, "deaths": 3, "damage": 2285, "healing": 75, "hero": "回声", "hero_en": "echo", "role": "damage"}, {"time_played": 121, "wins": 0, "losses": 1, "elims": 0, "assists": 0, "deaths": 3, "damage": 2091, "healing": 300, "hero": "温斯顿", "hero_en": "winston", "role": "tank"}, {"time_played": 98, "wins": 1, "losses": 0, "elims": 2, "assists": 0, "deaths": 1, "damage": 1456, "healing": 875, "hero": "瑞希", "hero_en": "mizuki", "role": "damage"}, {"time_played": 68, "wins": 0, "losses": 0, "elims": 0, "assists": 0, "deaths": 1, "damage": 576, "healing": 2, "hero": "阿三", "hero_en": "symmetra", "role": "damage"}, {"time_played": 36, "wins": 1, "losses": 0, "elims": 0, "assists": 0, "deaths": 1, "damage": 466, "healing": 0, "hero": "毛妹", "hero_en": "zarya", "role": "tank"}, {"time_played": 14, "wins": 0, "losses": 0, "elims": 0, "assists": 0, "deaths": 0, "damage": 0, "healing": 0, "hero": "源氏", "hero_en": "genji", "role": "damage"}], "vods": []}, {"battle_tag": "Probability-11240", "summary": {"username": "Probability", "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/b039e9410edf5ca0ff13717708ca5863fc6568cc124c9f64a3fd4418dfd7056f.png", "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/cc3adf22ff6b3789c679386c76c98ed3c48b18358597b3cb375680896822354d.png", "title": ":3", "endorsement": {"level": 4, "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"}, "competitive": {"pc": {"season": 25, "tank": {"division": "emerald", "tier": 5, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/tank.e363265db45af83a0a5613072d7a888b1bf8a5b5.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"}, "damage": {"division": "diamond", "tier": 5, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/offense.0f3b26f08388747909719cb6f8940d0b4683039e.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_DiamondTier.bc8c5d6005f916c62c51728087aeb26f4facaa9b.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"}, "support": {"division": "emerald", "tier": 5, "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon", "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png", "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"}, "open": null}, "console": null}, "last_updated_at": 1796458212}, "has_delta": true, "overall": {"time_played": 5100, "wins": 2, "losses": 6, "elims": 130, "assists": 11, "deaths": 43, "damage": 79413, "healing": 29026}, "role_stats": {"tank": {"time_played": 1038, "elims": 31, "deaths": 10, "damage": 19466, "healing": 1386, "assists": 3}, "damage": {"time_played": 1781, "elims": 47, "deaths": 17, "damage": 30690, "healing": 5374, "assists": 0}, "support": {"time_played": 2281, "elims": 52, "deaths": 16, "damage": 29257, "healing": 22266, "assists": 8}}, "heroes": [{"time_played": 772, "wins": 1, "losses": 1, "elims": 20, "assists": 3, "deaths": 7, "damage": 14977, "healing": 524, "hero": "奥丽莎", "hero_en": "orisa", "role": "tank"}, {"time_played": 522, "wins": 1, "losses": 0, "elims": 9, "assists": 5, "deaths": 1, "damage": 4119, "healing": 6644, "hero": "小锤", "hero_en": "brigitte", "role": "support"}, {"time_played": 493, "wins": 1, "losses": 0, "elims": 18, "assists": 0, "deaths": 3, "damage": 9542, "healing": 4172, "hero": "雾子", "hero_en": "kiriko", "role": "support"}, {"time_played": 425, "wins": 0, "losses": 0, "elims": 11, "assists": 0, "deaths": 4, "damage": 4359, "healing": 4530, "hero": "瑞希", "hero_en": "mizuki", "role": "damage"}, {"time_played": 419, "wins": 1, "losses": 0, "elims": 9, "assists": 3, "deaths": 3, "damage": 7463, "healing": 4338, "hero": "和尚", "hero_en": "zenyatta", "role": "support"}, {"time_played": 396, "wins": 0, "losses": 0, "elims": 9, "assists": 0, "deaths": 4, "damage": 7401, "healing": 0, "hero": "鼠鼠", "hero_en": "venture", "role": "damage"}, {"time_played": 314, "wins": 0, "losses": 1, "elims": 2, "assists": 0, "deaths": 3, "damage": 3044, "healing": 2991, "hero": "莫伊拉", "hero_en": "moira", "role": "support"}, {"time_played": 312, "wins": 0, "losses": 0, "elims": 7, "assists": 0, "deaths": 4, "damage": 3338, "healing": 1519, "hero": "巴蒂斯特", "hero_en": "baptiste", "role": "support"}, {"time_played": 300, "wins": 1, "losses": 0, "elims": 7, "assists": 0, "deaths": 1, "damage": 6815, "healing": 0, "hero": "卡西迪", "hero_en": "cassidy", "role": "damage"}, {"time_played": 270, "wins": 0, "losses": 1, "elims": 5, "assists": 0, "deaths": 5, "damage": 4831, "healing": 0, "hero": "法鸡", "hero_en": "pharah", "role": "damage"}, {"time_played": 266, "wins": 0, "losses": 1, "elims": 11, "assists": 0, "deaths": 3, "damage": 4489, "healing": 862, "hero": "渣客女王", "hero_en": "junker-queen", "role": "tank"}, {"time_played": 240, "wins": 0, "losses": 1, "elims": 10, "assists": 0, "deaths": 2, "damage": 4783, "healing": 734, "hero": "死神", "hero_en": "reaper", "role": "damage"}, {"time_played": 221, "wins": 0, "losses": 1, "elims": 7, "assists": 0, "deaths": 2, "damage": 1751, "healing": 2602, "hero": "安娜", "hero_en": "ana", "role": "support"}, {"time_played": 150, "wins": 0, "losses": 0, "elims": 5, "assists": 0, "deaths": 1, "damage": 2501, "healing": 110, "hero": "阿三", "hero_en": "symmetra", "role": "damage"}], "vods": []}], "awards": {"狗运小子（最佳胜率）": "Joker-229161", "确实是会保活大王": "Probability-11240", "最爱回家大王": "Joker-229161", "本周小天使": "HarryOtter-11657", "伤害确实是打满了大王": "Joker-229161", "真正的团队核心奉献之神": "Joker-229161", "传奇刮痧大王": "Joker-229161", "人头狗": "Probability-11240", "真·杀意很大": "Joker-229161", "可能真的要等ELO了": "Joker-229161", "应该就没在上班": "Joker-229161"}}
+{
+  "version": "V2.9",
+  "period": 7,
+  "sort_by": "time_played",
+  "players": [
+    {
+      "battle_tag": "BB8-11736",
+      "summary": {
+        "username": "BB8",
+        "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/f2daf9110711d0d1dc18bd298eaa992474b016250531961268b90da793d77903.png",
+        "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/2fe0e79a1550ad8e73ae4ab0df25c466a3227cf5119ca4e9769f52dab85d8fb8.png",
+        "title": "Unrelenting Hero",
+        "endorsement": {
+          "level": 4,
+          "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"
+        },
+        "competitive": {
+          "pc": {
+            "season": 25,
+            "tank": null,
+            "damage": {
+              "division": "master",
+              "tier": 5,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/offense.0f3b26f08388747909719cb6f8940d0b4683039e.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_MasterTier.d5994999a94e84aeff892ddc2df4019afe41bf59.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"
+            },
+            "support": {
+              "division": "emerald",
+              "tier": 5,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"
+            },
+            "open": {
+              "division": "diamond",
+              "tier": 4,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/open.a7d409c5697a3b4f179bfa34a209fd833c2ba6e8.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_DiamondTier.bc8c5d6005f916c62c51728087aeb26f4facaa9b.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_4.a86ba72795dcef9e04b6346163d3369eec13393f.png"
+            }
+          },
+          "console": null
+        },
+        "last_updated_at": 1794470533
+      },
+      "has_delta": false,
+      "prs": []
+    },
+    {
+      "battle_tag": "BouncyKnight-1179760",
+      "summary": {
+        "username": "BouncyKnight",
+        "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/f3912b88f885f0b5af8091477bd15ae44373669d83b919aeb514384e951c83b1.png",
+        "namecard": null,
+        "title": ":3",
+        "endorsement": {
+          "level": 5,
+          "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/5.47a76a6a547ef91d729ae62c21aa0d0ba5487aed.svg#icon"
+        },
+        "competitive": {
+          "pc": {
+            "season": 24,
+            "tank": null,
+            "damage": null,
+            "support": null,
+            "open": null
+          },
+          "console": null
+        },
+        "last_updated_at": null
+      },
+      "has_delta": false,
+      "prs": []
+    },
+    {
+      "battle_tag": "DoubleX-11153",
+      "summary": {
+        "username": "DoubleX",
+        "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/f34b8d41e633d1f6412eebee66ac7045e68b14510e5b4891ae82e3e5ff202e37.png",
+        "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/9042aec45f1bc50d64e0cdf0caa8e95e774d11f836cf24dcf2f7290d7dde2625.png",
+        "title": "Headliner",
+        "endorsement": {
+          "level": 5,
+          "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/5.47a76a6a547ef91d729ae62c21aa0d0ba5487aed.svg#icon"
+        },
+        "competitive": {
+          "pc": {
+            "season": 25,
+            "tank": null,
+            "damage": {
+              "division": "platinum",
+              "tier": 2,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/offense.0f3b26f08388747909719cb6f8940d0b4683039e.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_2.0e5d1cfda796f7b4362ef2ffa8a1053c20afa5af.png"
+            },
+            "support": null,
+            "open": null
+          },
+          "console": null
+        },
+        "last_updated_at": 1794125162
+      },
+      "has_delta": false,
+      "prs": []
+    },
+    {
+      "battle_tag": "George666-11942",
+      "summary": {
+        "username": "George666",
+        "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/1dccf1720c4cead8b26fc031b1e547f954e15ee87dd792976be8dd168eeb1bfd.png",
+        "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/19954780588f60f841203363e8bd76b9f85cde9fa51d463f5803cb21edcddfb0.png",
+        "title": "Double Agent",
+        "endorsement": {
+          "level": 4,
+          "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"
+        },
+        "competitive": {
+          "pc": {
+            "season": 25,
+            "tank": {
+              "division": "platinum",
+              "tier": 3,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/tank.e363265db45af83a0a5613072d7a888b1bf8a5b5.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_3.e9d892e479ca14e5543e71762459d11674504ed0.png"
+            },
+            "damage": null,
+            "support": {
+              "division": "platinum",
+              "tier": 3,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_3.e9d892e479ca14e5543e71762459d11674504ed0.png"
+            },
+            "open": null
+          },
+          "console": null
+        },
+        "last_updated_at": 1796458255
+      },
+      "has_delta": true,
+      "overall": {
+        "time_played": 8576,
+        "wins": 7,
+        "losses": 10,
+        "elims": 193,
+        "assists": 12,
+        "deaths": 79,
+        "damage": 152263,
+        "healing": 54275
+      },
+      "role_stats": {
+        "tank": {
+          "time_played": 3888,
+          "elims": 112,
+          "deaths": 33,
+          "damage": 98668,
+          "healing": 13165,
+          "assists": 2
+        },
+        "damage": {
+          "time_played": 3024,
+          "elims": 63,
+          "deaths": 31,
+          "damage": 46944,
+          "healing": 11013,
+          "assists": 0
+        },
+        "support": {
+          "time_played": 1664,
+          "elims": 18,
+          "deaths": 15,
+          "damage": 6651,
+          "healing": 30097,
+          "assists": 10
+        }
+      },
+      "heroes": [
+        {
+          "time_played": 2894,
+          "wins": 3,
+          "losses": 2,
+          "elims": 94,
+          "assists": 0,
+          "deaths": 23,
+          "damage": 53517,
+          "healing": 12915,
+          "hero": "温斯顿",
+          "hero_en": "winston",
+          "role": "tank",
+          "win_rate": 0.6
+        },
+        {
+          "time_played": 1279,
+          "wins": 1,
+          "losses": 2,
+          "elims": 29,
+          "assists": 0,
+          "deaths": 15,
+          "damage": 19298,
+          "healing": 110,
+          "hero": "死怨",
+          "hero_en": "shion",
+          "role": "damage",
+          "win_rate": 0.3333
+        },
+        {
+          "time_played": 1050,
+          "wins": 1,
+          "losses": 1,
+          "elims": 10,
+          "assists": 10,
+          "deaths": 6,
+          "damage": 3992,
+          "healing": 21875,
+          "hero": "雾子",
+          "hero_en": "kiriko",
+          "role": "support",
+          "win_rate": 0.5
+        },
+        {
+          "time_played": 915,
+          "wins": 1,
+          "losses": 1,
+          "elims": 17,
+          "assists": 2,
+          "deaths": 10,
+          "damage": 43400,
+          "healing": 0,
+          "hero": "西格玛",
+          "hero_en": "sigma",
+          "role": "tank",
+          "win_rate": 0.5
+        },
+        {
+          "time_played": 749,
+          "wins": 2,
+          "losses": 0,
+          "elims": 15,
+          "assists": 0,
+          "deaths": 5,
+          "damage": 7420,
+          "healing": 10619,
+          "hero": "朱诺",
+          "hero_en": "juno",
+          "role": "damage",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 467,
+          "wins": 0,
+          "losses": 1,
+          "elims": 11,
+          "assists": 0,
+          "deaths": 4,
+          "damage": 13095,
+          "healing": 284,
+          "hero": "堡垒",
+          "hero_en": "bastion",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 467,
+          "wins": 0,
+          "losses": 1,
+          "elims": 7,
+          "assists": 0,
+          "deaths": 6,
+          "damage": 6358,
+          "healing": 0,
+          "hero": "索杰恩",
+          "hero_en": "sojourn",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 320,
+          "wins": 0,
+          "losses": 1,
+          "elims": 0,
+          "assists": 0,
+          "deaths": 4,
+          "damage": 932,
+          "healing": 4399,
+          "hero": "花男",
+          "hero_en": "lifeweaver",
+          "role": "support",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 294,
+          "wins": 1,
+          "losses": 0,
+          "elims": 8,
+          "assists": 0,
+          "deaths": 5,
+          "damage": 1727,
+          "healing": 3823,
+          "hero": "卢西奥",
+          "hero_en": "lucio",
+          "role": "support",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 79,
+          "wins": 0,
+          "losses": 0,
+          "elims": 1,
+          "assists": 0,
+          "deaths": 0,
+          "damage": 1751,
+          "healing": 250,
+          "hero": "破坏球",
+          "hero_en": "wrecking-ball",
+          "role": "tank",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 59,
+          "wins": 0,
+          "losses": 1,
+          "elims": 1,
+          "assists": 0,
+          "deaths": 1,
+          "damage": 773,
+          "healing": 0,
+          "hero": "阿三",
+          "hero_en": "symmetra",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 3,
+          "wins": 0,
+          "losses": 0,
+          "elims": 0,
+          "assists": 0,
+          "deaths": 0,
+          "damage": 0,
+          "healing": 0,
+          "hero": "埃姆雷",
+          "hero_en": "emre",
+          "role": "damage",
+          "win_rate": 0.0
+        }
+      ],
+      "vods": [],
+      "prs": []
+    },
+    {
+      "battle_tag": "HarryOtter-11657",
+      "summary": {
+        "username": "HarryOtter",
+        "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/32cfc007cde935e4ad09501c0d8255147b64f1c8d41c608b9ed1b56b2672bc33.png",
+        "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/077168006ac4f87d1a9338b0278e0ada84064d3e42319b238173d84af26af6b2.png",
+        "title": "Femme Fatale",
+        "endorsement": {
+          "level": 4,
+          "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"
+        },
+        "competitive": {
+          "pc": {
+            "season": 25,
+            "tank": null,
+            "damage": null,
+            "support": {
+              "division": "emerald",
+              "tier": 5,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"
+            },
+            "open": null
+          },
+          "console": null
+        },
+        "last_updated_at": 1796458252
+      },
+      "has_delta": true,
+      "overall": {
+        "time_played": 8574,
+        "wins": 7,
+        "losses": 10,
+        "elims": 173,
+        "assists": 18,
+        "deaths": 92,
+        "damage": 112613,
+        "healing": 100043
+      },
+      "role_stats": {
+        "tank": {
+          "time_played": 0,
+          "elims": 0,
+          "deaths": 0,
+          "damage": 0,
+          "healing": 0,
+          "assists": 0
+        },
+        "damage": {
+          "time_played": 4545,
+          "elims": 89,
+          "deaths": 50,
+          "damage": 76423,
+          "healing": 45135,
+          "assists": 0
+        },
+        "support": {
+          "time_played": 4029,
+          "elims": 84,
+          "deaths": 42,
+          "damage": 36190,
+          "healing": 54908,
+          "assists": 18
+        }
+      },
+      "heroes": [
+        {
+          "time_played": 2525,
+          "wins": 0,
+          "losses": 5,
+          "elims": 24,
+          "assists": 0,
+          "deaths": 32,
+          "damage": 22778,
+          "healing": 45135,
+          "hero": "瑞希",
+          "hero_en": "mizuki",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 2145,
+          "wins": 3,
+          "losses": 1,
+          "elims": 66,
+          "assists": 0,
+          "deaths": 20,
+          "damage": 22214,
+          "healing": 33687,
+          "hero": "莫伊拉",
+          "hero_en": "moira",
+          "role": "support",
+          "win_rate": 0.75
+        },
+        {
+          "time_played": 2020,
+          "wins": 4,
+          "losses": 0,
+          "elims": 65,
+          "assists": 0,
+          "deaths": 18,
+          "damage": 53645,
+          "healing": 0,
+          "hero": "希拉",
+          "hero_en": "sierra",
+          "role": "damage",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 824,
+          "wins": 0,
+          "losses": 1,
+          "elims": 11,
+          "assists": 11,
+          "deaths": 12,
+          "damage": 6845,
+          "healing": 7342,
+          "hero": "安娜",
+          "hero_en": "ana",
+          "role": "support",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 595,
+          "wins": 1,
+          "losses": 1,
+          "elims": 6,
+          "assists": 5,
+          "deaths": 4,
+          "damage": 5121,
+          "healing": 8453,
+          "hero": "和尚",
+          "hero_en": "zenyatta",
+          "role": "support",
+          "win_rate": 0.5
+        },
+        {
+          "time_played": 387,
+          "wins": 0,
+          "losses": 1,
+          "elims": 1,
+          "assists": 0,
+          "deaths": 4,
+          "damage": 2010,
+          "healing": 5407,
+          "hero": "雾子",
+          "hero_en": "kiriko",
+          "role": "support",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 78,
+          "wins": 0,
+          "losses": 1,
+          "elims": 0,
+          "assists": 2,
+          "deaths": 2,
+          "damage": 0,
+          "healing": 19,
+          "hero": "天使",
+          "hero_en": "mercy",
+          "role": "support",
+          "win_rate": 0.0
+        }
+      ],
+      "vods": [
+        {
+          "title": "瑞希大王复盘",
+          "hero": "瑞希",
+          "map": "霓虹枢纽（防）",
+          "url": "https://www.bilibili.com/video/BV1UYbf6dEZJ/?spm_id_from=333.1387.homepage.video_card.click&vd_source=fb8d61fa3e166e50e3f97c7d3d8fc654"
+        }
+      ],
+      "prs": []
+    },
+    {
+      "battle_tag": "Joker-229161",
+      "summary": {
+        "username": "Joker",
+        "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/07ee5f56c443b48f2a622c9830c7c2f9d08b8927b2891962c288ab38e2434181.png",
+        "namecard": null,
+        "title": "Claw Machine Pro",
+        "endorsement": {
+          "level": 4,
+          "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"
+        },
+        "competitive": {
+          "pc": {
+            "season": 25,
+            "tank": {
+              "division": "emerald",
+              "tier": 2,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/tank.e363265db45af83a0a5613072d7a888b1bf8a5b5.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_2.0e5d1cfda796f7b4362ef2ffa8a1053c20afa5af.png"
+            },
+            "damage": {
+              "division": "diamond",
+              "tier": 5,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/offense.0f3b26f08388747909719cb6f8940d0b4683039e.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_DiamondTier.bc8c5d6005f916c62c51728087aeb26f4facaa9b.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"
+            },
+            "support": {
+              "division": "master",
+              "tier": 5,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_MasterTier.d5994999a94e84aeff892ddc2df4019afe41bf59.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"
+            },
+            "open": null
+          },
+          "console": null
+        },
+        "last_updated_at": null
+      },
+      "has_delta": true,
+      "overall": {
+        "time_played": 13385,
+        "wins": 15,
+        "losses": 11,
+        "elims": 416,
+        "assists": 15,
+        "deaths": 162,
+        "damage": 334524,
+        "healing": 33945
+      },
+      "role_stats": {
+        "tank": {
+          "time_played": 3978,
+          "elims": 137,
+          "deaths": 26,
+          "damage": 122537,
+          "healing": 13433,
+          "assists": 8
+        },
+        "damage": {
+          "time_played": 8206,
+          "elims": 263,
+          "deaths": 121,
+          "damage": 196599,
+          "healing": 6795,
+          "assists": 6
+        },
+        "support": {
+          "time_played": 1201,
+          "elims": 16,
+          "deaths": 15,
+          "damage": 15388,
+          "healing": 13717,
+          "assists": 1
+        }
+      },
+      "heroes": [
+        {
+          "time_played": 2256,
+          "wins": 2,
+          "losses": 2,
+          "elims": 85,
+          "assists": 0,
+          "deaths": 31,
+          "damage": 48098,
+          "healing": 586,
+          "hero": "卡西迪",
+          "hero_en": "cassidy",
+          "role": "damage",
+          "win_rate": 0.5
+        },
+        {
+          "time_played": 2021,
+          "wins": 4,
+          "losses": 0,
+          "elims": 82,
+          "assists": 8,
+          "deaths": 10,
+          "damage": 65208,
+          "healing": 0,
+          "hero": "西格玛",
+          "hero_en": "sigma",
+          "role": "tank",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 1312,
+          "wins": 0,
+          "losses": 2,
+          "elims": 46,
+          "assists": 0,
+          "deaths": 9,
+          "damage": 43566,
+          "healing": 10477,
+          "hero": "渣客女王",
+          "hero_en": "junker-queen",
+          "role": "tank",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 913,
+          "wins": 1,
+          "losses": 1,
+          "elims": 23,
+          "assists": 0,
+          "deaths": 17,
+          "damage": 16310,
+          "healing": 50,
+          "hero": "死怨",
+          "hero_en": "shion",
+          "role": "damage",
+          "win_rate": 0.5
+        },
+        {
+          "time_played": 807,
+          "wins": 0,
+          "losses": 2,
+          "elims": 24,
+          "assists": 0,
+          "deaths": 11,
+          "damage": 17912,
+          "healing": 0,
+          "hero": "法鸡",
+          "hero_en": "pharah",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 744,
+          "wins": 2,
+          "losses": 0,
+          "elims": 21,
+          "assists": 0,
+          "deaths": 9,
+          "damage": 16790,
+          "healing": 1453,
+          "hero": "士兵76",
+          "hero_en": "soldier-76",
+          "role": "damage",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 647,
+          "wins": 0,
+          "losses": 1,
+          "elims": 29,
+          "assists": 0,
+          "deaths": 9,
+          "damage": 20410,
+          "healing": 247,
+          "hero": "堡垒",
+          "hero_en": "bastion",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 626,
+          "wins": 1,
+          "losses": 0,
+          "elims": 19,
+          "assists": 3,
+          "deaths": 9,
+          "damage": 42566,
+          "healing": 2127,
+          "hero": "美",
+          "hero_en": "mei",
+          "role": "damage",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 546,
+          "wins": 1,
+          "losses": 0,
+          "elims": 17,
+          "assists": 0,
+          "deaths": 11,
+          "damage": 7512,
+          "healing": 279,
+          "hero": "斩仇",
+          "hero_en": "vendetta",
+          "role": "damage",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 516,
+          "wins": 0,
+          "losses": 1,
+          "elims": 7,
+          "assists": 0,
+          "deaths": 7,
+          "damage": 7685,
+          "healing": 7082,
+          "hero": "巴蒂斯特",
+          "hero_en": "baptiste",
+          "role": "support",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 382,
+          "wins": 0,
+          "losses": 0,
+          "elims": 9,
+          "assists": 1,
+          "deaths": 5,
+          "damage": 5013,
+          "healing": 5046,
+          "hero": "伊拉锐",
+          "hero_en": "illari",
+          "role": "support",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 303,
+          "wins": 1,
+          "losses": 0,
+          "elims": 12,
+          "assists": 3,
+          "deaths": 3,
+          "damage": 5938,
+          "healing": 0,
+          "hero": "狂鼠",
+          "hero_en": "junkrat",
+          "role": "damage",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 303,
+          "wins": 0,
+          "losses": 0,
+          "elims": 0,
+          "assists": 0,
+          "deaths": 3,
+          "damage": 2690,
+          "healing": 1589,
+          "hero": "雾子",
+          "hero_en": "kiriko",
+          "role": "support",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 299,
+          "wins": 0,
+          "losses": 0,
+          "elims": 5,
+          "assists": 0,
+          "deaths": 4,
+          "damage": 4369,
+          "healing": 0,
+          "hero": "艾什",
+          "hero_en": "ashe",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 288,
+          "wins": 0,
+          "losses": 0,
+          "elims": 5,
+          "assists": 0,
+          "deaths": 5,
+          "damage": 3469,
+          "healing": 134,
+          "hero": "鼠鼠",
+          "hero_en": "venture",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 257,
+          "wins": 0,
+          "losses": 1,
+          "elims": 5,
+          "assists": 0,
+          "deaths": 3,
+          "damage": 5535,
+          "healing": 703,
+          "hero": "末日铁拳",
+          "hero_en": "doomfist",
+          "role": "tank",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 246,
+          "wins": 0,
+          "losses": 0,
+          "elims": 12,
+          "assists": 0,
+          "deaths": 4,
+          "damage": 5100,
+          "healing": 967,
+          "hero": "死神",
+          "hero_en": "reaper",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 231,
+          "wins": 1,
+          "losses": 0,
+          "elims": 4,
+          "assists": 0,
+          "deaths": 0,
+          "damage": 5671,
+          "healing": 1953,
+          "hero": "猪猪",
+          "hero_en": "roadhog",
+          "role": "tank",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 209,
+          "wins": 1,
+          "losses": 0,
+          "elims": 5,
+          "assists": 0,
+          "deaths": 3,
+          "damage": 3808,
+          "healing": 0,
+          "hero": "托比昂",
+          "hero_en": "torbjorn",
+          "role": "damage",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 142,
+          "wins": 0,
+          "losses": 0,
+          "elims": 4,
+          "assists": 0,
+          "deaths": 3,
+          "damage": 2285,
+          "healing": 75,
+          "hero": "回声",
+          "hero_en": "echo",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 121,
+          "wins": 0,
+          "losses": 1,
+          "elims": 0,
+          "assists": 0,
+          "deaths": 3,
+          "damage": 2091,
+          "healing": 300,
+          "hero": "温斯顿",
+          "hero_en": "winston",
+          "role": "tank",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 98,
+          "wins": 1,
+          "losses": 0,
+          "elims": 2,
+          "assists": 0,
+          "deaths": 1,
+          "damage": 1456,
+          "healing": 875,
+          "hero": "瑞希",
+          "hero_en": "mizuki",
+          "role": "damage",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 68,
+          "wins": 0,
+          "losses": 0,
+          "elims": 0,
+          "assists": 0,
+          "deaths": 1,
+          "damage": 576,
+          "healing": 2,
+          "hero": "阿三",
+          "hero_en": "symmetra",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 36,
+          "wins": 1,
+          "losses": 0,
+          "elims": 0,
+          "assists": 0,
+          "deaths": 1,
+          "damage": 466,
+          "healing": 0,
+          "hero": "毛妹",
+          "hero_en": "zarya",
+          "role": "tank",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 14,
+          "wins": 0,
+          "losses": 0,
+          "elims": 0,
+          "assists": 0,
+          "deaths": 0,
+          "damage": 0,
+          "healing": 0,
+          "hero": "源氏",
+          "hero_en": "genji",
+          "role": "damage",
+          "win_rate": 0.0
+        }
+      ],
+      "vods": [],
+      "prs": []
+    },
+    {
+      "battle_tag": "Probability-11240",
+      "summary": {
+        "username": "Probability",
+        "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/b039e9410edf5ca0ff13717708ca5863fc6568cc124c9f64a3fd4418dfd7056f.png",
+        "namecard": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/cc3adf22ff6b3789c679386c76c98ed3c48b18358597b3cb375680896822354d.png",
+        "title": ":3",
+        "endorsement": {
+          "level": 4,
+          "frame": "https://static.playoverwatch.com/images/pages/career/icons/endorsement/4.3b2140459f3c83ff3e9ce180646c692184aa2833.svg#icon"
+        },
+        "competitive": {
+          "pc": {
+            "season": 25,
+            "tank": {
+              "division": "emerald",
+              "tier": 5,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/tank.e363265db45af83a0a5613072d7a888b1bf8a5b5.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"
+            },
+            "damage": {
+              "division": "diamond",
+              "tier": 5,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/offense.0f3b26f08388747909719cb6f8940d0b4683039e.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_DiamondTier.bc8c5d6005f916c62c51728087aeb26f4facaa9b.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"
+            },
+            "support": {
+              "division": "emerald",
+              "tier": 5,
+              "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/support.f4dbde20ae498cf0d6fd01e697fada8d99ec3a72.svg#icon",
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"
+            },
+            "open": null
+          },
+          "console": null
+        },
+        "last_updated_at": 1796458212
+      },
+      "has_delta": true,
+      "overall": {
+        "time_played": 5100,
+        "wins": 2,
+        "losses": 6,
+        "elims": 130,
+        "assists": 11,
+        "deaths": 43,
+        "damage": 79413,
+        "healing": 29026
+      },
+      "role_stats": {
+        "tank": {
+          "time_played": 1038,
+          "elims": 31,
+          "deaths": 10,
+          "damage": 19466,
+          "healing": 1386,
+          "assists": 3
+        },
+        "damage": {
+          "time_played": 1781,
+          "elims": 47,
+          "deaths": 17,
+          "damage": 30690,
+          "healing": 5374,
+          "assists": 0
+        },
+        "support": {
+          "time_played": 2281,
+          "elims": 52,
+          "deaths": 16,
+          "damage": 29257,
+          "healing": 22266,
+          "assists": 8
+        }
+      },
+      "heroes": [
+        {
+          "time_played": 772,
+          "wins": 1,
+          "losses": 1,
+          "elims": 20,
+          "assists": 3,
+          "deaths": 7,
+          "damage": 14977,
+          "healing": 524,
+          "hero": "奥丽莎",
+          "hero_en": "orisa",
+          "role": "tank",
+          "win_rate": 0.5
+        },
+        {
+          "time_played": 522,
+          "wins": 1,
+          "losses": 0,
+          "elims": 9,
+          "assists": 5,
+          "deaths": 1,
+          "damage": 4119,
+          "healing": 6644,
+          "hero": "小锤",
+          "hero_en": "brigitte",
+          "role": "support",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 493,
+          "wins": 1,
+          "losses": 0,
+          "elims": 18,
+          "assists": 0,
+          "deaths": 3,
+          "damage": 9542,
+          "healing": 4172,
+          "hero": "雾子",
+          "hero_en": "kiriko",
+          "role": "support",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 425,
+          "wins": 0,
+          "losses": 0,
+          "elims": 11,
+          "assists": 0,
+          "deaths": 4,
+          "damage": 4359,
+          "healing": 4530,
+          "hero": "瑞希",
+          "hero_en": "mizuki",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 419,
+          "wins": 1,
+          "losses": 0,
+          "elims": 9,
+          "assists": 3,
+          "deaths": 3,
+          "damage": 7463,
+          "healing": 4338,
+          "hero": "和尚",
+          "hero_en": "zenyatta",
+          "role": "support",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 396,
+          "wins": 0,
+          "losses": 0,
+          "elims": 9,
+          "assists": 0,
+          "deaths": 4,
+          "damage": 7401,
+          "healing": 0,
+          "hero": "鼠鼠",
+          "hero_en": "venture",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 314,
+          "wins": 0,
+          "losses": 1,
+          "elims": 2,
+          "assists": 0,
+          "deaths": 3,
+          "damage": 3044,
+          "healing": 2991,
+          "hero": "莫伊拉",
+          "hero_en": "moira",
+          "role": "support",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 312,
+          "wins": 0,
+          "losses": 0,
+          "elims": 7,
+          "assists": 0,
+          "deaths": 4,
+          "damage": 3338,
+          "healing": 1519,
+          "hero": "巴蒂斯特",
+          "hero_en": "baptiste",
+          "role": "support",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 300,
+          "wins": 1,
+          "losses": 0,
+          "elims": 7,
+          "assists": 0,
+          "deaths": 1,
+          "damage": 6815,
+          "healing": 0,
+          "hero": "卡西迪",
+          "hero_en": "cassidy",
+          "role": "damage",
+          "win_rate": 1.0
+        },
+        {
+          "time_played": 270,
+          "wins": 0,
+          "losses": 1,
+          "elims": 5,
+          "assists": 0,
+          "deaths": 5,
+          "damage": 4831,
+          "healing": 0,
+          "hero": "法鸡",
+          "hero_en": "pharah",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 266,
+          "wins": 0,
+          "losses": 1,
+          "elims": 11,
+          "assists": 0,
+          "deaths": 3,
+          "damage": 4489,
+          "healing": 862,
+          "hero": "渣客女王",
+          "hero_en": "junker-queen",
+          "role": "tank",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 240,
+          "wins": 0,
+          "losses": 1,
+          "elims": 10,
+          "assists": 0,
+          "deaths": 2,
+          "damage": 4783,
+          "healing": 734,
+          "hero": "死神",
+          "hero_en": "reaper",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 221,
+          "wins": 0,
+          "losses": 1,
+          "elims": 7,
+          "assists": 0,
+          "deaths": 2,
+          "damage": 1751,
+          "healing": 2602,
+          "hero": "安娜",
+          "hero_en": "ana",
+          "role": "support",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 150,
+          "wins": 0,
+          "losses": 0,
+          "elims": 5,
+          "assists": 0,
+          "deaths": 1,
+          "damage": 2501,
+          "healing": 110,
+          "hero": "阿三",
+          "hero_en": "symmetra",
+          "role": "damage",
+          "win_rate": 0.0
+        }
+      ],
+      "vods": [],
+      "prs": []
+    }
+  ],
+  "awards": {
+    "狗运小子（最佳胜率）": {
+      "winner": "Joker-229161",
+      "winner_value": 0.58,
+      "runner_up": "George666-11942",
+      "runner_up_value": 0.41,
+      "diff": 0.17,
+      "is_crushing": true
+    },
+    "确实是会保活大王": {
+      "winner": "Probability-11240",
+      "winner_value": 5.06,
+      "runner_up": "George666-11942",
+      "runner_up_value": 5.53,
+      "diff": 0.47,
+      "is_crushing": false
+    },
+    "最爱回家大王": {
+      "winner": "Joker-229161",
+      "winner_value": 7.26,
+      "runner_up": "HarryOtter-11657",
+      "runner_up_value": 6.44,
+      "diff": 0.82,
+      "is_crushing": false
+    },
+    "本周小天使": {
+      "winner": "HarryOtter-11657",
+      "winner_value": 7000.91,
+      "runner_up": "George666-11942",
+      "runner_up_value": 3797.22,
+      "diff": 3203.68,
+      "is_crushing": true
+    },
+    "伤害确实是打满了大王": {
+      "winner": "Joker-229161",
+      "winner_value": 14995.47,
+      "runner_up": "George666-11942",
+      "runner_up_value": 10652.73,
+      "diff": 4342.74,
+      "is_crushing": true
+    },
+    "真正的团队核心奉献之神": {
+      "winner": "Joker-229161",
+      "winner_value": 19.32,
+      "runner_up": "Probability-11240",
+      "runner_up_value": 16.59,
+      "diff": 2.73,
+      "is_crushing": false
+    },
+    "传奇刮痧大王": {
+      "winner": "Joker-229161",
+      "winner_value": 804.14,
+      "runner_up": "George666-11942",
+      "runner_up_value": 788.93,
+      "diff": 15.22,
+      "is_crushing": false
+    },
+    "人头狗": {
+      "winner": "Probability-11240",
+      "winner_value": 610.87,
+      "runner_up": "HarryOtter-11657",
+      "runner_up_value": 650.94,
+      "diff": 40.07,
+      "is_crushing": false
+    },
+    "真·杀意很大": {
+      "winner": "Joker-229161",
+      "winner_value": 18.65,
+      "runner_up": "Probability-11240",
+      "runner_up_value": 15.29,
+      "diff": 3.35,
+      "is_crushing": false
+    },
+    "可能真的要等ELO了": {
+      "winner": "Joker-229161",
+      "winner_value": 11,
+      "runner_up": "George666-11942",
+      "runner_up_value": 10,
+      "diff": 1,
+      "is_crushing": false
+    },
+    "应该就没在上班": {
+      "winner": "Joker-229161",
+      "winner_value": 13385,
+      "runner_up": "George666-11942",
+      "runner_up_value": 8576,
+      "diff": 4809,
+      "is_crushing": true
+    },
+    "英雄池深似大海奖": {
+      "winner": "HarryOtter-11657",
+      "winner_value": 3,
+      "runner_up": "Joker-229161",
+      "runner_up_value": 3,
+      "diff": 0,
+      "is_crushing": false
+    },
+    "绝活哥（最专一）": {
+      "winner": "George666-11942",
+      "winner_value": 0.34,
+      "runner_up": "HarryOtter-11657",
+      "runner_up_value": 0.29,
+      "diff": 0.04,
+      "is_crushing": false
+    }
+  },
+  "generated_at": "2026-12-05",
+  "award_history": {
+    "Joker-229161": {
+      "total": 8,
+      "awards": {
+        "狗运小子（最佳胜率）": 1,
+        "最爱回家大王": 1,
+        "伤害确实是打满了大王": 1,
+        "真正的团队核心奉献之神": 1,
+        "传奇刮痧大王": 1,
+        "真·杀意很大": 1,
+        "可能真的要等ELO了": 1,
+        "应该就没在上班": 1
+      }
+    },
+    "Probability-11240": {
+      "total": 2,
+      "awards": {
+        "确实是会保活大王": 1,
+        "人头狗": 1
+      }
+    },
+    "HarryOtter-11657": {
+      "total": 2,
+      "awards": {
+        "本周小天使": 1,
+        "英雄池深似大海奖": 1
+      }
+    },
+    "George666-11942": {
+      "total": 1,
+      "awards": {
+        "绝活哥（最专一）": 1
+      }
+    }
+  }
+}

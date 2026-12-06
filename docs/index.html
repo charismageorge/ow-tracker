@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OW Team Tracker V2.8</title>
+    <title>OW Team Tracker V2.9</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script>
@@ -35,9 +35,14 @@
           <p class="text-xs font-bold uppercase tracking-[0.25em] text-ow-orange">Overwatch Team Weekly</p>
           <h1 class="mt-2 text-3xl font-black tracking-tight sm:text-4xl">车队周报：数据去水，战力溯源</h1>
         </div>
-        <div class="flex items-center gap-3">
+        <div class="flex flex-wrap items-center gap-3">
+          <select id="historySelect" onchange="onSelectHistory(this.value)" class="hidden bg-ow-panel border border-white/15 text-slate-200 text-sm rounded-lg px-3 py-2 font-bold focus:outline-none focus:border-ow-orange">
+          </select>
+          <button onclick="copyTeamAIPrompt()" class="bg-ow-panel hover:bg-ow-orange hover:text-ow-ink border border-ow-orange/40 text-ow-orange text-sm rounded-lg px-4 py-2 font-bold transition-all shadow-[0_0_15px_rgba(249,158,26,0.15)]">
+            🤖 复制 AI 复盘词
+          </button>
           <span class="bg-ow-panel border border-emerald-500/30 text-emerald-400 text-sm rounded-lg px-4 py-2 font-bold shadow-[0_0_15px_rgba(16,185,129,0.2)]">
-            <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse mr-2"></span>静态数据已归档
+            <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse mr-2"></span><span id="archiveStatusText">静态数据已归档</span>
           </span>
         </div>
       </header>
@@ -49,6 +54,10 @@
             <span class="text-xs text-slate-500 font-normal ml-2">（点击奖项卡片查看评选标准）</span>
         </h2>
         <div id="awardsGrid" class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3"></div>
+        <div id="awardHistorySection" class="hidden mt-4 bg-ow-panel/70 border border-white/10 rounded-xl p-4">
+            <div class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">🏅 历史大王殿堂（累计获奖次数）</div>
+            <div id="awardHistoryGrid" class="flex flex-wrap gap-2"></div>
+        </div>
       </section>
 
 
@@ -85,9 +94,14 @@
                         <p id="modalPlayTime" class="text-xs text-ow-orange font-bold">近期游玩: 0 小时</p>
                     </div>
                 </div>
-                <button onclick="closeModal()" class="text-slate-400 hover:text-white transition p-2 bg-white/5 rounded-lg hover:bg-rose-500/20 hover:text-rose-400">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-                </button>
+                <div class="flex items-center gap-2">
+                    <button onclick="copyPlayerAIPrompt()" class="bg-white/5 hover:bg-ow-orange hover:text-ow-ink text-ow-orange border border-ow-orange/30 px-3 py-1.5 rounded-lg text-xs font-bold transition-all">
+                        🤖 复制个人 AI 复盘词
+                    </button>
+                    <button onclick="closeModal()" class="text-slate-400 hover:text-white transition p-2 bg-white/5 rounded-lg hover:bg-rose-500/20 hover:text-rose-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                </div>
             </div>
 
 
@@ -196,12 +210,24 @@
     </div>
 
 
+    <div id="toast" class="fixed bottom-6 right-6 z-[70] hidden bg-ow-panel border border-ow-orange/60 text-white text-sm font-bold px-4 py-3 rounded-xl shadow-2xl"></div>
+
     <script>
+      let globalReportData = null;
       let globalTeamData = [];
       let currentPlayerInfo = null; // 记录当前弹窗选中的玩家信息
       let currentRole = 'damage';
       let currentHeroSort = 'time_played';
       let radarChartInstance = null;
+
+
+      function showToast(msg) {
+          const el = document.getElementById('toast');
+          el.innerText = msg;
+          el.classList.remove('hidden');
+          clearTimeout(window.__toastTimer);
+          window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+      }
 
 
       function capitalize(str) { return str.charAt(0).toUpperCase() + str.slice(1); }
@@ -215,7 +241,8 @@
           "狗运小子（最佳胜率）": "🍀", "确实是会保活大王": "🛡️", "最爱回家大王": "💀",
           "本周小天使": "👼", "伤害确实是打满了大王": "💥", "真正的团队核心奉献之神": "🤝",
           "传奇刮痧大王": "🔋", "人头狗": "🥷", "真·杀意很大": "🩸",
-          "可能真的要等ELO了": "📉", "应该就没在上班": "🎮"
+          "可能真的要等ELO了": "📉", "应该就没在上班": "🎮",
+          "英雄池深似大海奖": "🌊", "绝活哥（最专一）": "🎯"
       };
 
 
@@ -231,12 +258,59 @@
           "人头狗": "【总伤害量 ÷ 消灭数】最低者。极低的伤害却拿到了极多的击杀，K 头狂魔，效率刺客。",
           "真·杀意很大": "【每 10 分钟消灭数】本周全队最高者。眼里只有杀戮，绝对的处决机器。",
           "可能真的要等ELO了": "本周输掉的场次最多的人。别灰心，系统总会安排一波连胜还给你的。",
-          "应该就没在上班": "本周总游玩时间最长的人。真正的网瘾少年/本周车队绝对劳模！"
+          "应该就没在上班": "本周总游玩时间最长的人。真正的网瘾少年/本周车队绝对劳模！",
+          "英雄池深似大海奖": "本周单英雄游玩时长达到 20 分钟以上的英雄数量最多者，真正的全能摇摆位！",
+          "绝活哥（最专一）": "本周最常用单一英雄占个人总游玩时长比例最高者，一招鲜吃遍天！"
       };
 
 
-      // 核心：读取静态 JSON 文件
-      async function loadReport() {
+      async function initHistoryIndex() {
+          try {
+              const res = await fetch('./data/index.json');
+              if (!res.ok) return;
+              const idx = await res.json();
+              if (idx.reports && idx.reports.length > 0) {
+                  const sel = document.getElementById('historySelect');
+                  sel.innerHTML = idx.reports.map((r, i) =>
+                      `<option value="./data/${r.file}">${i === 0 ? '最新 · ' : '往期 · '}${r.date}</option>`
+                  ).join('');
+                  sel.classList.remove('hidden');
+              }
+              if (idx.award_history) {
+                  renderAwardHistory(idx.award_history);
+              }
+          } catch (e) {
+              // index.json 尚未生成时静默降级为仅加载 latest.json
+          }
+      }
+
+
+      function onSelectHistory(fileUrl) {
+          loadReport(fileUrl);
+      }
+
+
+      function renderAwardHistory(awardHistory) {
+          const entries = Object.entries(awardHistory || {});
+          const section = document.getElementById('awardHistorySection');
+          const grid = document.getElementById('awardHistoryGrid');
+          if (entries.length === 0) {
+              section.classList.add('hidden');
+              return;
+          }
+          section.classList.remove('hidden');
+          grid.innerHTML = entries.map(([tag, info], idx) => `
+              <div class="px-3 py-1.5 rounded-lg bg-black/30 border border-white/10 text-xs flex items-center gap-2">
+                  <span class="text-ow-orange font-black">#${idx + 1}</span>
+                  <span class="text-white font-bold">${tag}</span>
+                  <span class="text-emerald-400 font-mono font-bold">${info.total} 次</span>
+              </div>
+          `).join('');
+      }
+
+
+      // 核心：读取静态 JSON 文件（支持 latest.json 或历史归档）
+      async function loadReport(url = './data/latest.json') {
           document.getElementById("playersGrid").innerHTML = "";
           document.getElementById("awardsGrid").innerHTML = "";
           document.getElementById("loading").classList.remove("hidden");
@@ -244,12 +318,18 @@
 
 
           try {
-              // 🌟 更改为拉取同目录的静态文件 
-              const res = await fetch('./data/latest.json'); 
+              const res = await fetch(url);
               const data = await res.json();
-              globalTeamData = data.players;
+              globalReportData = data;
+              globalTeamData = data.players || [];
+              if (data.generated_at) {
+                  document.getElementById("archiveStatusText").innerText = `归档日期: ${data.generated_at}`;
+              }
               renderAwards(data.awards);
-              renderPlayers(data.players);
+              if (data.award_history) {
+                  renderAwardHistory(data.award_history);
+              }
+              renderPlayers(globalTeamData);
           } catch(e) {
               console.error(e);
               document.getElementById("loading").innerHTML = `<p class="text-rose-400">读取周报失败，请确认 data/latest.json 存在</p>`;
@@ -257,6 +337,87 @@
               document.getElementById("loading").classList.remove("flex");
               document.getElementById("loading").classList.add("hidden");
           }
+      }
+
+
+      function buildTeamAIPrompt() {
+          if (!globalReportData) return '';
+          const lines = [
+              `你是一位风趣犀利的守望先锋（Overwatch）车队数据分析教练。请根据以下本周去水后的真实增量战绩，为车队写一份带锐评、亮点表扬和具体改进建议的复盘报告：`,
+              ``,
+              `【统计周期】过去 ${globalReportData.period || 7} 天${globalReportData.generated_at ? '（归档日期：' + globalReportData.generated_at + '）' : ''}`,
+              ``,
+              `【本期大王奖项】`
+          ];
+          for (const [name, val] of Object.entries(globalReportData.awards || {})) {
+              if (typeof val === 'object' && val !== null) {
+                  const vs = val.runner_up ? `（力压 ${val.runner_up}，差距 ${val.diff}${val.is_crushing ? '，惊天优势' : ''}）` : '';
+                  lines.push(`- ${name}: ${val.winner}${vs}`);
+              } else {
+                  lines.push(`- ${name}: ${val}`);
+              }
+          }
+          lines.push('', '【队员战绩明细】');
+          (globalReportData.players || []).forEach(p => {
+              const uname = p.summary?.username || p.battle_tag;
+              if (!p.has_delta) {
+                  lines.push(`- ${uname}: 本周无有效对局数据`);
+                  return;
+              }
+              const o = p.overall;
+              const wr = (safeDiv(o.wins, o.wins + o.losses) * 100).toFixed(1);
+              const kda = getKDA(o.elims, o.assists, o.deaths).toFixed(2);
+              const hrs = (o.time_played / 3600).toFixed(1);
+              const topHeroes = (p.heroes || []).slice(0, 3).map(h => {
+                  const hWr = (safeDiv(h.wins, h.wins + h.losses) * 100).toFixed(0);
+                  return `${h.hero}(${(h.time_played/60).toFixed(0)}m, ${h.wins}W-${h.losses}L ${hWr}%)`;
+              }).join(' / ');
+              const prText = (p.prs && p.prs.length > 0) ? ` | 个人新高PR: ${p.prs.map(x => `${x.label}(${x.value})`).join(', ')}` : '';
+              lines.push(`- ${uname} (${p.battle_tag}): 时长 ${hrs}h, 胜率 ${wr}% (${o.wins}W-${o.losses}L), KDA ${kda}, 伤害/10m ${getPer10(o.damage, o.time_played).toFixed(0)}, 治疗/10m ${getPer10(o.healing, o.time_played).toFixed(0)}, 阵亡/10m ${getPer10(o.deaths, o.time_played).toFixed(1)} | 主玩: ${topHeroes}${prText}`);
+          });
+          return lines.join('\n');
+      }
+
+
+      async function copyTextToClipboard(text, successMsg) {
+          try {
+              await navigator.clipboard.writeText(text);
+              showToast(successMsg);
+          } catch (e) {
+              const ta = document.createElement('textarea');
+              ta.value = text;
+              document.body.appendChild(ta);
+              ta.select();
+              document.execCommand('copy');
+              document.body.removeChild(ta);
+              showToast(successMsg);
+          }
+      }
+
+
+      function copyTeamAIPrompt() {
+          const prompt = buildTeamAIPrompt();
+          if (!prompt) return;
+          copyTextToClipboard(prompt, '✅ 已复制全队 AI 复盘提示词！');
+      }
+
+
+      function copyPlayerAIPrompt() {
+          if (!currentPlayerInfo || !currentPlayerInfo.has_delta) return;
+          const p = currentPlayerInfo;
+          const o = p.overall;
+          const uname = p.summary?.username || p.battle_tag;
+          const lines = [
+              `你是守望先锋私人教练，请针对队员 ${uname} (${p.battle_tag}) 本周去水后的战绩给出深度复盘与上分建议：`,
+              `- 总时长: ${(o.time_played/3600).toFixed(1)}h | 胜负: ${o.wins}W-${o.losses}L (${(safeDiv(o.wins, o.wins+o.losses)*100).toFixed(1)}%) | KDA: ${getKDA(o.elims, o.assists, o.deaths).toFixed(2)}`,
+              `- 每10分钟: 消灭 ${getPer10(o.elims, o.time_played).toFixed(1)}, 助攻 ${getPer10(o.assists, o.time_played).toFixed(1)}, 阵亡 ${getPer10(o.deaths, o.time_played).toFixed(1)}, 伤害 ${getPer10(o.damage, o.time_played).toFixed(0)}, 治疗 ${getPer10(o.healing, o.time_played).toFixed(0)}`,
+              `- 英雄表现:`
+          ];
+          (p.heroes || []).forEach(h => {
+              const hWr = (safeDiv(h.wins, h.wins + h.losses) * 100).toFixed(0);
+              lines.push(`  * ${h.hero} [${h.role}]: ${(h.time_played/60).toFixed(0)}min, ${h.wins}W-${h.losses}L (${hWr}%), KDA ${getKDA(h.elims, h.assists, h.deaths).toFixed(2)}, 伤/10m ${getPer10(h.damage, h.time_played).toFixed(0)}, 治/10m ${getPer10(h.healing, h.time_played).toFixed(0)}, 死/10m ${getPer10(h.deaths, h.time_played).toFixed(1)}`);
+          });
+          copyTextToClipboard(lines.join('\n'), `✅ 已复制 ${uname} 的个人 AI 复盘词！`);
       }
 
 
@@ -284,10 +445,16 @@
       function renderAwards(awards) {
           if (!awards || Object.keys(awards).length === 0) return;
           const container = document.getElementById("awardsGrid");
-          for (const [awardName, winner] of Object.entries(awards)) {
+          for (const [awardName, awardVal] of Object.entries(awards)) {
+              const isObj = typeof awardVal === "object" && awardVal !== null;
+              const winner = isObj ? awardVal.winner : awardVal;
+              const runnerUp = isObj ? awardVal.runner_up : null;
+              const isCrushing = isObj ? Boolean(awardVal.is_crushing) : false;
               const icon = awardIcons[awardName] || "🏅";
               const isBad = ["最爱回家大王", "可能真的要等ELO了", "传奇刮痧大王"].includes(awardName);
               const colorClass = isBad ? "border-rose-900/50 bg-rose-950/20 text-rose-300 hover:bg-rose-900/30" : "border-ow-orange/30 bg-ow-orange/10 text-ow-orange hover:bg-ow-orange/20";
+              const runnerHtml = runnerUp ? `<div class="text-[10px] text-slate-400 truncate w-full mt-1">力压 ${runnerUp}</div>` : '';
+              const crushingHtml = isCrushing ? `<span class="mt-1 inline-block px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/40 text-[9px] text-amber-300 font-bold">🔥 惊天优势</span>` : '';
               
               // 🌟 加入点击事件和动画
               container.innerHTML += `
@@ -295,6 +462,8 @@
                       <div class="text-2xl mb-1">${icon}</div>
                       <div class="text-[10px] text-slate-300 font-medium mb-1">${awardName}</div>
                       <div class="text-sm font-black truncate w-full">${winner}</div>
+                      ${runnerHtml}
+                      ${crushingHtml}
                   </div>
               `;
           }
@@ -339,6 +508,11 @@
               });
 
 
+              const prBadgesHtml = (p.prs && p.prs.length > 0)
+                  ? `<div class="flex flex-wrap gap-1.5 mb-3">${p.prs.map(pr => `<span class="px-2 py-0.5 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-bold">🔥 ${pr.label} (${pr.value})</span>`).join('')}</div>`
+                  : '';
+
+
               container.innerHTML += `
                   <article class="flex flex-col rounded-3xl border border-white/10 bg-ow-panel p-5 shadow-2xl transition hover:border-ow-orange/50 group">
                       <div class="flex items-center justify-between mb-4 pb-4 border-b border-white/10">
@@ -354,6 +528,7 @@
                               深度分析
                           </button>
                       </div>
+                      ${prBadgesHtml}
 
 
                       <div class="grid grid-cols-2 gap-3 mb-4">
@@ -587,7 +762,8 @@
       }
 
 
-      // 初始化读取
+      // 初始化读取：先加载历史索引与获奖榜，再加载最新周报
+      initHistoryIndex();
       loadReport();
     </script>
 </body>

@@ -34,7 +34,16 @@ from generate_mock_data import generate_mock_db
 generate_mock_db("test_ow_data.db")
 
 import main
-from main import app, calc_hero_win_rate, get_team_report, sort_hero_deltas
+from main import (
+    app,
+    calc_hero_win_rate,
+    compute_award_history,
+    compute_award_v2,
+    detect_player_prs,
+    get_team_report,
+    save_static_report,
+    sort_hero_deltas,
+)
 
 class TestOWTracker(unittest.TestCase):
     def setUp(self):
@@ -77,25 +86,31 @@ class TestOWTracker(unittest.TestCase):
             self.assertIn("role_stats", p)
             self.assertIn("heroes", p)
         
-        # 验证具体的“大王”颁发
+        # 验证具体的“大王”颁发（V2.9 结构化奖项）
         awards = data["awards"]
         # 保活大王死亡率极低且胜率高达80%，应该获得这两个奖
-        self.assertEqual(awards.get("确实是会保活大王"), "保活大王#5678")
-        self.assertEqual(awards.get("狗运小子（最佳胜率）"), "保活大王#5678")
+        self.assertEqual(awards["确实是会保活大王"]["winner"], "保活大王#5678")
+        self.assertEqual(awards["狗运小子（最佳胜率）"]["winner"], "保活大王#5678")
+        self.assertIsNotNone(awards["狗运小子（最佳胜率）"]["runner_up"])
+        self.assertGreater(awards["狗运小子（最佳胜率）"]["diff"], 0)
         
-        # 盾牌猛击 1 胜 7 负，1 个消灭 30 阵亡 30000 伤害，应该获得最爱回家大王、传奇刮痧大王与可能要等ELO
-        self.assertEqual(awards.get("最爱回家大王"), "源氏神#1234") # 源氏神阵亡/10min 比例最高
-        self.assertEqual(awards.get("传奇刮痧大王"), "盾牌猛击#9999")
-        self.assertEqual(awards.get("可能真的要等ELO了"), "盾牌猛击#9999")
+        # 盾牌猛击 1 胜 7 负，刮痧且负场最多；源氏神阵亡/10min 比例最高
+        self.assertEqual(awards["最爱回家大王"]["winner"], "源氏神#1234")
+        self.assertEqual(awards["传奇刮痧大王"]["winner"], "盾牌猛击#9999")
+        self.assertEqual(awards["可能真的要等ELO了"]["winner"], "盾牌猛击#9999")
         
         # 源氏神伤害超高，且击杀最多
-        self.assertEqual(awards.get("伤害确实是打满了大王"), "源氏神#1234")
-        self.assertEqual(awards.get("真·杀意很大"), "源氏神#1234")
+        self.assertEqual(awards["伤害确实是打满了大王"]["winner"], "源氏神#1234")
+        self.assertEqual(awards["真·杀意很大"]["winner"], "源氏神#1234")
         
         # 爱心天使时长最长，治疗最高，助攻最高
-        self.assertEqual(awards.get("应该就没在上班"), "爱心天使#8888")
-        self.assertEqual(awards.get("本周小天使"), "爱心天使#8888")
-        self.assertEqual(awards.get("真正的团队核心奉献之神"), "爱心天使#8888")
+        self.assertEqual(awards["应该就没在上班"]["winner"], "爱心天使#8888")
+        self.assertEqual(awards["本周小天使"]["winner"], "爱心天使#8888")
+        self.assertEqual(awards["真正的团队核心奉献之神"]["winner"], "爱心天使#8888")
+
+        # V2.9 新增奖项存在
+        self.assertIn("英雄池深似大海奖", awards)
+        self.assertIn("绝活哥（最专一）", awards)
 
     def test_trend_api(self):
         """测试历史趋势趋势接口"""
@@ -249,6 +264,116 @@ class TestHeroWinRateSorting(unittest.TestCase):
                 # 非法排序参数返回 422
                 res_bad = client.get("/api/report/7?sort_by=unknown")
                 self.assertEqual(res_bad.status_code, 422)
+
+
+class TestV29Features(unittest.TestCase):
+    """测试 V2.9 评选引擎 V2、个人 PR 突破与历史周报归档统计"""
+
+    def test_compute_award_v2_crushing_and_close(self):
+        deltas = {
+            "A#1": {"time_played": 3600, "damage": 30000},
+            "B#2": {"time_played": 3600, "damage": 15000},
+            "C#3": {"time_played": 300, "damage": 99999},  # 不满 min_time=600 应被过滤
+        }
+        res_crushing = compute_award_v2(deltas, lambda t, d: d["damage"], reverse=True)
+        self.assertEqual(res_crushing["winner"], "A#1")
+        self.assertEqual(res_crushing["runner_up"], "B#2")
+        self.assertEqual(res_crushing["diff"], 15000)
+        self.assertTrue(res_crushing["is_crushing"])
+
+        deltas_close = {
+            "A#1": {"time_played": 3600, "damage": 11000},
+            "B#2": {"time_played": 3600, "damage": 10000},
+        }
+        res_close = compute_award_v2(deltas_close, lambda t, d: d["damage"], reverse=True)
+        self.assertEqual(res_close["winner"], "A#1")
+        self.assertEqual(res_close["runner_up"], "B#2")
+        self.assertFalse(res_close["is_crushing"])
+
+    def test_compute_award_v2_single_and_empty(self):
+        single = {"Solo#1": {"time_played": 1200, "wins": 5}}
+        res_single = compute_award_v2(single, lambda t, d: d["wins"], reverse=True)
+        self.assertEqual(res_single["winner"], "Solo#1")
+        self.assertIsNone(res_single["runner_up"])
+        self.assertFalse(res_single["is_crushing"])
+
+        too_short = {"Short#1": {"time_played": 100, "wins": 5}}
+        res_empty = compute_award_v2(too_short, lambda t, d: d["wins"], reverse=True, min_time=600)
+        self.assertTrue(res_empty["winner"].startswith("无"))
+        self.assertIsNone(res_empty["runner_up"])
+
+    def test_detect_player_prs_and_static_archive(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            # 1. 先归档一期历史周报
+            report_week1 = {
+                "period": 7,
+                "players": [
+                    {
+                        "battle_tag": "A#1",
+                        "has_delta": True,
+                        "overall": {
+                            "time_played": 3600,
+                            "wins": 5,
+                            "losses": 5,
+                            "elims": 60,
+                            "assists": 30,
+                            "deaths": 30,
+                            "damage": 30000,
+                            "healing": 6000,
+                        },
+                    }
+                ],
+                "awards": {
+                    "伤害确实是打满了大王": {"winner": "A#1", "runner_up": "B#2", "diff": 1000, "is_crushing": False},
+                    "狗运小子（最佳胜率）": {"winner": "B#2", "runner_up": "A#1", "diff": 0.1, "is_crushing": False},
+                },
+            }
+            save_static_report(report_week1, data_dir=tmpdir, report_date="2026-11-28")
+            # 首期无历史参照，PR 应为空
+            self.assertEqual(report_week1["players"][0]["prs"], [])
+
+            # 2. 第二期 A#1 的胜率、KDA 和伤害全部刷新纪录
+            report_week2 = {
+                "period": 7,
+                "players": [
+                    {
+                        "battle_tag": "A#1",
+                        "has_delta": True,
+                        "overall": {
+                            "time_played": 3600,
+                            "wins": 8,
+                            "losses": 2,
+                            "elims": 90,
+                            "assists": 40,
+                            "deaths": 20,
+                            "damage": 48000,
+                            "healing": 3000,  # 低于上期，不应触发治疗 PR
+                        },
+                    }
+                ],
+                "awards": {
+                    "伤害确实是打满了大王": {"winner": "A#1", "runner_up": "B#2", "diff": 2000, "is_crushing": True},
+                    "狗运小子（最佳胜率）": {"winner": "A#1", "runner_up": "B#2", "diff": 0.3, "is_crushing": True},
+                },
+            }
+            idx = save_static_report(report_week2, data_dir=tmpdir, report_date="2026-12-05")
+
+            # 验证 PR 突破检测
+            pr_metrics = {pr["metric"] for pr in report_week2["players"][0]["prs"]}
+            self.assertIn("win_rate", pr_metrics)
+            self.assertIn("kda", pr_metrics)
+            self.assertIn("dmg_10", pr_metrics)
+            self.assertNotIn("heal_10", pr_metrics)
+
+            # 验证历史归档索引与累计获奖次数统计
+            self.assertEqual(idx["latest"], "2026-12-05")
+            self.assertEqual([r["date"] for r in idx["reports"]], ["2026-12-05", "2026-11-28"])
+            self.assertEqual(idx["award_history"]["A#1"]["total"], 3)
+            self.assertEqual(idx["award_history"]["B#2"]["total"], 1)
+            self.assertTrue(os.path.exists(os.path.join(tmpdir, "latest.json")))
+            self.assertTrue(os.path.exists(os.path.join(tmpdir, "index.json")))
+            self.assertTrue(os.path.exists(os.path.join(tmpdir, "history", "2026-12-05.json")))
+
 
 if __name__ == "__main__":
     unittest.main()
