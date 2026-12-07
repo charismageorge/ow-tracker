@@ -272,10 +272,10 @@
             "season": 25,
             "tank": {
               "division": "platinum",
-              "tier": 3,
+              "tier": 2,
               "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/tank.e363265db45af83a0a5613072d7a888b1bf8a5b5.svg#icon",
               "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_PlatinumTier.694340e3a5b2031d4fac9eb1d8f52c6855d4c072.png",
-              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_3.e9d892e479ca14e5543e71762459d11674504ed0.png"
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_2.0e5d1cfda796f7b4362ef2ffa8a1053c20afa5af.png"
             },
             "damage": null,
             "support": {
@@ -289,101 +289,101 @@
           },
           "console": null
         },
-        "last_updated_at": 1796544936
+        "last_updated_at": 1796630145
       },
       "has_delta": true,
       "overall": {
-        "time_played": 20322,
-        "wins": 19,
-        "losses": 20,
-        "elims": 518,
-        "assists": 27,
-        "deaths": 192,
-        "damage": 339231,
-        "healing": 95336
+        "time_played": 29343,
+        "wins": 26,
+        "losses": 29,
+        "elims": 786,
+        "assists": 50,
+        "deaths": 269,
+        "damage": 499703,
+        "healing": 130434
       },
       "role_stats": {
         "tank": {
-          "time_played": 13681,
-          "elims": 403,
-          "deaths": 123,
-          "damage": 268006,
-          "healing": 42111,
-          "assists": 12
+          "time_played": 20926,
+          "elims": 648,
+          "deaths": 177,
+          "damage": 413613,
+          "healing": 59393,
+          "assists": 29
         },
         "damage": {
-          "time_played": 4170,
-          "elims": 91,
-          "deaths": 45,
-          "damage": 60140,
+          "time_played": 4679,
+          "elims": 98,
+          "deaths": 51,
+          "damage": 67406,
           "healing": 11481,
           "assists": 0
         },
         "support": {
-          "time_played": 2471,
-          "elims": 24,
-          "deaths": 24,
-          "damage": 11085,
-          "healing": 41744,
-          "assists": 15
+          "time_played": 3738,
+          "elims": 40,
+          "deaths": 41,
+          "damage": 18684,
+          "healing": 59560,
+          "assists": 21
         }
       },
       "heroes": [
         {
-          "time_played": 9260,
-          "wins": 11,
-          "losses": 7,
-          "elims": 277,
+          "time_played": 12103,
+          "wins": 15,
+          "losses": 8,
+          "elims": 375,
           "assists": 0,
-          "deaths": 80,
-          "damage": 155315,
-          "healing": 39679,
+          "deaths": 97,
+          "damage": 204782,
+          "healing": 52121,
           "hero": "温斯顿",
           "hero_en": "winston",
           "role": "tank",
-          "win_rate": 0.6111
+          "win_rate": 0.6522
         },
         {
-          "time_played": 2106,
-          "wins": 1,
-          "losses": 2,
-          "elims": 70,
-          "assists": 5,
-          "deaths": 20,
-          "damage": 43891,
-          "healing": 1837,
-          "hero": "拉玛刹",
-          "hero_en": "ramattra",
-          "role": "tank",
-          "win_rate": 0.3333
-        },
-        {
-          "time_played": 1921,
+          "time_played": 4034,
           "wins": 3,
-          "losses": 1,
-          "elims": 51,
-          "assists": 6,
-          "deaths": 17,
-          "damage": 63481,
+          "losses": 4,
+          "elims": 126,
+          "assists": 18,
+          "deaths": 35,
+          "damage": 115353,
           "healing": 0,
           "hero": "西格玛",
           "hero_en": "sigma",
           "role": "tank",
-          "win_rate": 0.75
+          "win_rate": 0.4286
         },
         {
-          "time_played": 1857,
-          "wins": 1,
-          "losses": 2,
-          "elims": 16,
-          "assists": 15,
-          "deaths": 15,
-          "damage": 8426,
-          "healing": 33522,
+          "time_played": 3469,
+          "wins": 4,
+          "losses": 3,
+          "elims": 115,
+          "assists": 10,
+          "deaths": 32,
+          "damage": 75089,
+          "healing": 3411,
+          "hero": "拉玛刹",
+          "hero_en": "ramattra",
+          "role": "tank",
+          "win_rate": 0.5714
+        },
+        {
+          "time_played": 3124,
+          "wins": 2,
+          "losses": 3,
+          "elims": 32,
+          "assists": 21,
+          "deaths": 32,
+          "damage": 16025,
+          "healing": 51338,
           "hero": "雾子",
           "hero_en": "kiriko",
           "role": "support",
-          "win_rate": 0.3333
+          "win_rate": 0.4
         },
         {
           "time_played": 1798,
@@ -400,13 +400,13 @@
           "win_rate": 0.5
         },
         {
-          "time_played": 844,
+          "time_played": 934,
           "wins": 0,
           "losses": 2,
-          "elims": 13,
+          "elims": 17,
           "assists": 0,
-          "deaths": 12,
-          "damage": 12044,
+          "deaths": 13,
+          "damage": 13661,
           "healing": 0,
           "hero": "索杰恩",
           "hero_en": "sojourn",
@@ -428,6 +428,20 @@
           "win_rate": 1.0
         },
         {
+          "time_played": 645,
+          "wins": 0,
+          "losses": 1,
+          "elims": 24,
+          "assists": 0,
+          "deaths": 3,
+          "damage": 8423,
+          "healing": 2280,
+          "hero": "D.Va",
+          "hero_en": "dva",
+          "role": "tank",
+          "win_rate": 0.0
+        },
+        {
           "time_played": 467,
           "wins": 0,
           "losses": 1,
@@ -439,6 +453,34 @@
           "hero": "堡垒",
           "hero_en": "bastion",
           "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 419,
+          "wins": 0,
+          "losses": 1,
+          "elims": 3,
+          "assists": 0,
+          "deaths": 5,
+          "damage": 5649,
+          "healing": 0,
+          "hero": "弗雷娅",
+          "hero_en": "freja",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 412,
+          "wins": 0,
+          "losses": 1,
+          "elims": 4,
+          "assists": 0,
+          "deaths": 7,
+          "damage": 6431,
+          "healing": 1331,
+          "hero": "渣客女王",
+          "hero_en": "junker-queen",
+          "role": "tank",
           "win_rate": 0.0
         },
         {
@@ -498,20 +540,6 @@
           "win_rate": 0.0
         },
         {
-          "time_played": 131,
-          "wins": 0,
-          "losses": 0,
-          "elims": 1,
-          "assists": 0,
-          "deaths": 3,
-          "damage": 1784,
-          "healing": 345,
-          "hero": "渣客女王",
-          "hero_en": "junker-queen",
-          "role": "tank",
-          "win_rate": 0.0
-        },
-        {
           "time_played": 79,
           "wins": 0,
           "losses": 0,
@@ -557,22 +585,16 @@
       "vods": [],
       "prs": [
         {
-          "metric": "win_rate",
-          "label": "胜率新高",
-          "value": 48.7,
-          "previous_best": 41.2
-        },
-        {
           "metric": "kda",
           "label": "KDA 新高",
-          "value": 2.84,
-          "previous_best": 2.59
+          "value": 3.11,
+          "previous_best": 2.84
         },
         {
           "metric": "elims_10",
           "label": "场均消灭新高",
-          "value": 15.3,
-          "previous_best": 13.5
+          "value": 16.1,
+          "previous_best": 15.3
         }
       ]
     },
@@ -603,18 +625,18 @@
           },
           "console": null
         },
-        "last_updated_at": 1796544942
+        "last_updated_at": 1796630147
       },
       "has_delta": true,
       "overall": {
-        "time_played": 20316,
-        "wins": 20,
-        "losses": 20,
-        "elims": 404,
-        "assists": 51,
-        "deaths": 223,
-        "damage": 263161,
-        "healing": 185704
+        "time_played": 29857,
+        "wins": 29,
+        "losses": 27,
+        "elims": 595,
+        "assists": 97,
+        "deaths": 290,
+        "damage": 366100,
+        "healing": 303237
       },
       "role_stats": {
         "tank": {
@@ -626,92 +648,92 @@
           "assists": 0
         },
         "damage": {
-          "time_played": 12436,
-          "elims": 269,
-          "deaths": 138,
-          "damage": 200154,
-          "healing": 88033,
+          "time_played": 16496,
+          "elims": 363,
+          "deaths": 168,
+          "damage": 254174,
+          "healing": 123240,
           "assists": 0
         },
         "support": {
-          "time_played": 7880,
-          "elims": 135,
-          "deaths": 85,
-          "damage": 63007,
-          "healing": 97671,
-          "assists": 51
+          "time_played": 13361,
+          "elims": 232,
+          "deaths": 122,
+          "damage": 111926,
+          "healing": 179997,
+          "assists": 97
         }
       },
       "heroes": [
         {
-          "time_played": 6283,
-          "wins": 9,
-          "losses": 4,
-          "elims": 184,
+          "time_played": 8249,
+          "wins": 11,
+          "losses": 5,
+          "elims": 243,
           "assists": 0,
-          "deaths": 68,
-          "damage": 138951,
+          "deaths": 84,
+          "damage": 175275,
           "healing": 0,
           "hero": "希拉",
           "hero_en": "sierra",
           "role": "damage",
-          "win_rate": 0.6923
+          "win_rate": 0.6875
         },
         {
-          "time_played": 4558,
-          "wins": 1,
-          "losses": 7,
-          "elims": 59,
+          "time_played": 6618,
+          "wins": 3,
+          "losses": 8,
+          "elims": 94,
           "assists": 0,
-          "deaths": 53,
-          "damage": 46731,
-          "healing": 79441,
+          "deaths": 66,
+          "damage": 64118,
+          "healing": 114648,
           "hero": "瑞希",
           "hero_en": "mizuki",
           "role": "damage",
-          "win_rate": 0.125
+          "win_rate": 0.2727
         },
         {
-          "time_played": 2998,
-          "wins": 2,
+          "time_played": 4622,
+          "wins": 5,
           "losses": 4,
-          "elims": 25,
-          "assists": 29,
-          "deaths": 39,
-          "damage": 20263,
-          "healing": 29187,
+          "elims": 45,
+          "assists": 52,
+          "deaths": 49,
+          "damage": 29439,
+          "healing": 51087,
           "hero": "安娜",
           "hero_en": "ana",
           "role": "support",
-          "win_rate": 0.3333
+          "win_rate": 0.5556
         },
         {
-          "time_played": 2170,
-          "wins": 3,
-          "losses": 1,
-          "elims": 67,
-          "assists": 0,
-          "deaths": 20,
-          "damage": 22489,
-          "healing": 33907,
-          "hero": "莫伊拉",
-          "hero_en": "moira",
-          "role": "support",
-          "win_rate": 0.75
-        },
-        {
-          "time_played": 2157,
-          "wins": 4,
-          "losses": 1,
-          "elims": 42,
-          "assists": 20,
-          "deaths": 19,
-          "damage": 17952,
-          "healing": 27572,
+          "time_played": 4337,
+          "wins": 5,
+          "losses": 4,
+          "elims": 80,
+          "assists": 43,
+          "deaths": 34,
+          "damage": 37870,
+          "healing": 61415,
           "hero": "和尚",
           "hero_en": "zenyatta",
           "role": "support",
-          "win_rate": 0.8
+          "win_rate": 0.5556
+        },
+        {
+          "time_played": 3847,
+          "wins": 4,
+          "losses": 3,
+          "elims": 106,
+          "assists": 0,
+          "deaths": 32,
+          "damage": 42314,
+          "healing": 60490,
+          "hero": "莫伊拉",
+          "hero_en": "moira",
+          "role": "support",
+          "win_rate": 0.5714
         },
         {
           "time_played": 777,
@@ -728,13 +750,13 @@
           "win_rate": 1.0
         },
         {
-          "time_played": 633,
+          "time_played": 667,
           "wins": 1,
           "losses": 0,
           "elims": 8,
           "assists": 0,
-          "deaths": 5,
-          "damage": 3305,
+          "deaths": 6,
+          "damage": 3614,
           "healing": 8592,
           "hero": "朱诺",
           "hero_en": "juno",
@@ -796,8 +818,14 @@
         {
           "metric": "win_rate",
           "label": "胜率新高",
-          "value": 50.0,
-          "previous_best": 41.2
+          "value": 51.8,
+          "previous_best": 50.0
+        },
+        {
+          "metric": "kda",
+          "label": "KDA 新高",
+          "value": 2.39,
+          "previous_best": 2.08
         }
       ]
     },
@@ -823,11 +851,11 @@
               "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_2.0e5d1cfda796f7b4362ef2ffa8a1053c20afa5af.png"
             },
             "damage": {
-              "division": "emerald",
-              "tier": 1,
+              "division": "diamond",
+              "tier": 5,
               "role_icon": "https://static.playoverwatch.com/images/pages/career/icons/role/offense.0f3b26f08388747909719cb6f8940d0b4683039e.svg#icon",
-              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_EmeraldTier.d82e76cb2deeac6d1f4d4cf4d8914517d903eeeb.png",
-              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_1.10f427bf8f2f16171ce550a90c29626b438f6efd.png"
+              "rank_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/Rank_DiamondTier.bc8c5d6005f916c62c51728087aeb26f4facaa9b.png",
+              "tier_icon": "https://static.playoverwatch.com/images/pages/career/icons/rank/TierDivision_5.b1cc1770c12501c536e18127c83169f65e3e5de0.png"
             },
             "support": {
               "division": "master",
@@ -844,42 +872,70 @@
       },
       "has_delta": true,
       "overall": {
-        "time_played": 30016,
-        "wins": 31,
-        "losses": 27,
-        "elims": 879,
-        "assists": 90,
-        "deaths": 331,
-        "damage": 595753,
-        "healing": 167304
+        "time_played": 41415,
+        "wins": 39,
+        "losses": 36,
+        "elims": 1220,
+        "assists": 137,
+        "deaths": 430,
+        "damage": 817391,
+        "healing": 246177
       },
       "role_stats": {
         "tank": {
-          "time_played": 4523,
-          "elims": 160,
-          "deaths": 29,
-          "damage": 142041,
-          "healing": 15203,
+          "time_played": 5790,
+          "elims": 209,
+          "deaths": 36,
+          "damage": 177113,
+          "healing": 19093,
           "assists": 8
         },
         "damage": {
-          "time_played": 14766,
-          "elims": 447,
-          "deaths": 199,
-          "damage": 312281,
-          "healing": 28855,
+          "time_played": 21174,
+          "elims": 648,
+          "deaths": 265,
+          "damage": 455880,
+          "healing": 58444,
           "assists": 6
         },
         "support": {
-          "time_played": 10727,
-          "elims": 272,
-          "deaths": 103,
-          "damage": 141431,
-          "healing": 123246,
-          "assists": 76
+          "time_played": 14451,
+          "elims": 363,
+          "deaths": 129,
+          "damage": 184398,
+          "healing": 168640,
+          "assists": 123
         }
       },
       "heroes": [
+        {
+          "time_played": 4102,
+          "wins": 6,
+          "losses": 2,
+          "elims": 84,
+          "assists": 50,
+          "deaths": 29,
+          "damage": 41508,
+          "healing": 47748,
+          "hero": "安娜",
+          "hero_en": "ana",
+          "role": "support",
+          "win_rate": 0.75
+        },
+        {
+          "time_played": 3481,
+          "wins": 2,
+          "losses": 3,
+          "elims": 90,
+          "assists": 60,
+          "deaths": 35,
+          "damage": 46449,
+          "healing": 38261,
+          "hero": "和尚",
+          "hero_en": "zenyatta",
+          "role": "support",
+          "win_rate": 0.4
+        },
         {
           "time_played": 3390,
           "wins": 3,
@@ -895,18 +951,32 @@
           "win_rate": 0.5
         },
         {
-          "time_played": 2386,
-          "wins": 1,
+          "time_played": 2969,
+          "wins": 3,
           "losses": 3,
-          "elims": 58,
-          "assists": 36,
-          "deaths": 28,
-          "damage": 32730,
-          "healing": 26107,
-          "hero": "和尚",
-          "hero_en": "zenyatta",
-          "role": "support",
-          "win_rate": 0.25
+          "elims": 88,
+          "assists": 0,
+          "deaths": 43,
+          "damage": 61791,
+          "healing": 0,
+          "hero": "法鸡",
+          "hero_en": "pharah",
+          "role": "damage",
+          "win_rate": 0.5
+        },
+        {
+          "time_played": 2664,
+          "wins": 5,
+          "losses": 1,
+          "elims": 93,
+          "assists": 0,
+          "deaths": 22,
+          "damage": 69893,
+          "healing": 0,
+          "hero": "托比昂",
+          "hero_en": "torbjorn",
+          "role": "damage",
+          "win_rate": 0.8333
         },
         {
           "time_played": 2369,
@@ -923,6 +993,20 @@
           "win_rate": 0.5
         },
         {
+          "time_played": 2325,
+          "wins": 3,
+          "losses": 1,
+          "elims": 78,
+          "assists": 3,
+          "deaths": 18,
+          "damage": 36938,
+          "healing": 28939,
+          "hero": "巴蒂斯特",
+          "hero_en": "baptiste",
+          "role": "support",
+          "win_rate": 0.75
+        },
+        {
           "time_played": 2021,
           "wins": 4,
           "losses": 0,
@@ -937,46 +1021,32 @@
           "win_rate": 1.0
         },
         {
-          "time_played": 1969,
-          "wins": 4,
-          "losses": 0,
-          "elims": 48,
-          "assists": 29,
-          "deaths": 11,
-          "damage": 19769,
-          "healing": 21715,
-          "hero": "安娜",
-          "hero_en": "ana",
-          "role": "support",
-          "win_rate": 1.0
-        },
-        {
-          "time_played": 1829,
-          "wins": 2,
-          "losses": 1,
-          "elims": 55,
-          "assists": 1,
-          "deaths": 17,
-          "damage": 29429,
-          "healing": 21732,
-          "hero": "巴蒂斯特",
-          "hero_en": "baptiste",
-          "role": "support",
-          "win_rate": 0.6667
-        },
-        {
-          "time_played": 1634,
+          "time_played": 1792,
           "wins": 0,
           "losses": 3,
-          "elims": 43,
+          "elims": 68,
           "assists": 0,
-          "deaths": 28,
-          "damage": 30010,
-          "healing": 0,
-          "hero": "法鸡",
-          "hero_en": "pharah",
-          "role": "damage",
+          "deaths": 12,
+          "damage": 52522,
+          "healing": 5685,
+          "hero": "温斯顿",
+          "hero_en": "winston",
+          "role": "tank",
           "win_rate": 0.0
+        },
+        {
+          "time_played": 1442,
+          "wins": 1,
+          "losses": 1,
+          "elims": 39,
+          "assists": 0,
+          "deaths": 14,
+          "damage": 25148,
+          "healing": 23749,
+          "hero": "瑞希",
+          "hero_en": "mizuki",
+          "role": "damage",
+          "win_rate": 0.5
         },
         {
           "time_played": 1312,
@@ -993,18 +1063,32 @@
           "win_rate": 0.0
         },
         {
-          "time_played": 1306,
-          "wins": 3,
-          "losses": 0,
-          "elims": 47,
+          "time_played": 1117,
+          "wins": 1,
+          "losses": 2,
+          "elims": 24,
           "assists": 0,
-          "deaths": 12,
-          "damage": 22495,
-          "healing": 0,
-          "hero": "托比昂",
-          "hero_en": "torbjorn",
+          "deaths": 6,
+          "damage": 10249,
+          "healing": 16111,
+          "hero": "朱诺",
+          "hero_en": "juno",
           "role": "damage",
-          "win_rate": 1.0
+          "win_rate": 0.3333
+        },
+        {
+          "time_played": 1094,
+          "wins": 1,
+          "losses": 1,
+          "elims": 29,
+          "assists": 0,
+          "deaths": 13,
+          "damage": 23236,
+          "healing": 2278,
+          "hero": "士兵76",
+          "hero_en": "soldier-76",
+          "role": "damage",
+          "win_rate": 0.5
         },
         {
           "time_played": 1085,
@@ -1035,6 +1119,20 @@
           "win_rate": 0.0
         },
         {
+          "time_played": 930,
+          "wins": 0,
+          "losses": 1,
+          "elims": 37,
+          "assists": 0,
+          "deaths": 12,
+          "damage": 16975,
+          "healing": 280,
+          "hero": "鼠鼠",
+          "hero_en": "venture",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
           "time_played": 913,
           "wins": 1,
           "losses": 1,
@@ -1047,20 +1145,6 @@
           "hero_en": "shion",
           "role": "damage",
           "win_rate": 0.5
-        },
-        {
-          "time_played": 898,
-          "wins": 0,
-          "losses": 1,
-          "elims": 36,
-          "assists": 0,
-          "deaths": 11,
-          "damage": 16603,
-          "healing": 280,
-          "hero": "鼠鼠",
-          "hero_en": "venture",
-          "role": "damage",
-          "win_rate": 0.0
         },
         {
           "time_played": 857,
@@ -1077,20 +1161,6 @@
           "win_rate": 0.5
         },
         {
-          "time_played": 817,
-          "wins": 2,
-          "losses": 0,
-          "elims": 23,
-          "assists": 0,
-          "deaths": 11,
-          "damage": 17587,
-          "healing": 1564,
-          "hero": "士兵76",
-          "hero_en": "soldier-76",
-          "role": "damage",
-          "win_rate": 1.0
-        },
-        {
           "time_played": 767,
           "wins": 0,
           "losses": 2,
@@ -1102,20 +1172,6 @@
           "hero": "花男",
           "hero_en": "lifeweaver",
           "role": "support",
-          "win_rate": 0.0
-        },
-        {
-          "time_played": 666,
-          "wins": 0,
-          "losses": 2,
-          "elims": 23,
-          "assists": 0,
-          "deaths": 6,
-          "damage": 21595,
-          "healing": 2070,
-          "hero": "温斯顿",
-          "hero_en": "winston",
-          "role": "tank",
           "win_rate": 0.0
         },
         {
@@ -1133,6 +1189,20 @@
           "win_rate": 1.0
         },
         {
+          "time_played": 624,
+          "wins": 0,
+          "losses": 0,
+          "elims": 20,
+          "assists": 0,
+          "deaths": 11,
+          "damage": 10319,
+          "healing": 0,
+          "hero": "索杰恩",
+          "hero_en": "sojourn",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
           "time_played": 607,
           "wins": 2,
           "losses": 0,
@@ -1147,18 +1217,32 @@
           "win_rate": 1.0
         },
         {
-          "time_played": 603,
-          "wins": 1,
+          "time_played": 600,
+          "wins": 0,
           "losses": 1,
-          "elims": 16,
+          "elims": 33,
           "assists": 0,
-          "deaths": 3,
-          "damage": 6556,
-          "healing": 9391,
-          "hero": "朱诺",
-          "hero_en": "juno",
+          "deaths": 4,
+          "damage": 19130,
+          "healing": 0,
+          "hero": "希拉",
+          "hero_en": "sierra",
           "role": "damage",
-          "win_rate": 0.5
+          "win_rate": 0.0
+        },
+        {
+          "time_played": 599,
+          "wins": 0,
+          "losses": 1,
+          "elims": 8,
+          "assists": 0,
+          "deaths": 12,
+          "damage": 6233,
+          "healing": 50,
+          "hero": "源氏",
+          "hero_en": "genji",
+          "role": "damage",
+          "win_rate": 0.0
         },
         {
           "time_played": 546,
@@ -1259,46 +1343,18 @@
           "win_rate": 1.0
         },
         {
-          "time_played": 204,
-          "wins": 1,
-          "losses": 0,
-          "elims": 1,
-          "assists": 0,
-          "deaths": 3,
-          "damage": 2842,
-          "healing": 0,
-          "hero": "源氏",
-          "hero_en": "genji",
-          "role": "damage",
-          "win_rate": 1.0
-        },
-        {
-          "time_played": 165,
+          "time_played": 183,
           "wins": 0,
           "losses": 0,
-          "elims": 3,
+          "elims": 2,
           "assists": 0,
           "deaths": 2,
-          "damage": 3399,
-          "healing": 0,
-          "hero": "索杰恩",
-          "hero_en": "sojourn",
+          "damage": 2477,
+          "healing": 39,
+          "hero": "阿三",
+          "hero_en": "symmetra",
           "role": "damage",
           "win_rate": 0.0
-        },
-        {
-          "time_played": 146,
-          "wins": 1,
-          "losses": 0,
-          "elims": 3,
-          "assists": 0,
-          "deaths": 2,
-          "damage": 1784,
-          "healing": 1681,
-          "hero": "瑞希",
-          "hero_en": "mizuki",
-          "role": "damage",
-          "win_rate": 1.0
         },
         {
           "time_played": 142,
@@ -1315,17 +1371,17 @@
           "win_rate": 0.0
         },
         {
-          "time_played": 68,
+          "time_played": 141,
           "wins": 0,
           "losses": 0,
-          "elims": 0,
+          "elims": 4,
           "assists": 0,
           "deaths": 1,
-          "damage": 576,
-          "healing": 2,
-          "hero": "阿三",
-          "hero_en": "symmetra",
-          "role": "damage",
+          "damage": 4145,
+          "healing": 275,
+          "hero": "拉玛刹",
+          "hero_en": "ramattra",
+          "role": "tank",
           "win_rate": 0.0
         },
         {
@@ -1341,6 +1397,20 @@
           "hero_en": "zarya",
           "role": "tank",
           "win_rate": 1.0
+        },
+        {
+          "time_played": 27,
+          "wins": 0,
+          "losses": 0,
+          "elims": 0,
+          "assists": 0,
+          "deaths": 0,
+          "damage": 0,
+          "healing": 0,
+          "hero": "黑影",
+          "hero_en": "sombra",
+          "role": "damage",
+          "win_rate": 0.0
         },
         {
           "time_played": 19,
@@ -1362,14 +1432,14 @@
         {
           "metric": "kda",
           "label": "KDA 新高",
-          "value": 2.93,
-          "previous_best": 2.66
+          "value": 3.16,
+          "previous_best": 2.93
         },
         {
           "metric": "heal_10",
           "label": "场均治疗新高",
-          "value": 3344.0,
-          "previous_best": 1522.0
+          "value": 3566.0,
+          "previous_best": 3344.0
         }
       ]
     },
@@ -1658,56 +1728,56 @@
       "winner": "DoubleX-11153",
       "winner_value": 0.88,
       "runner_up": "Joker-229161",
-      "runner_up_value": 0.53,
-      "diff": 0.34,
+      "runner_up_value": 0.52,
+      "diff": 0.35,
       "is_crushing": true
     },
     "确实是会保活大王": {
       "winner": "Probability-11240",
       "winner_value": 5.06,
       "runner_up": "George666-11942",
-      "runner_up_value": 5.67,
-      "diff": 0.61,
+      "runner_up_value": 5.5,
+      "diff": 0.44,
       "is_crushing": false
     },
     "最爱回家大王": {
       "winner": "DoubleX-11153",
       "winner_value": 7.01,
       "runner_up": "Joker-229161",
-      "runner_up_value": 6.62,
-      "diff": 0.4,
+      "runner_up_value": 6.23,
+      "diff": 0.78,
       "is_crushing": false
     },
     "本周小天使": {
       "winner": "HarryOtter-11657",
-      "winner_value": 5484.47,
-      "runner_up": "Probability-11240",
-      "runner_up_value": 3414.82,
-      "diff": 2069.64,
+      "winner_value": 6093.79,
+      "runner_up": "Joker-229161",
+      "runner_up_value": 3566.49,
+      "diff": 2527.3,
       "is_crushing": true
     },
     "伤害确实是打满了大王": {
       "winner": "Joker-229161",
-      "winner_value": 11908.71,
+      "winner_value": 11841.96,
       "runner_up": "George666-11942",
-      "runner_up_value": 10015.68,
-      "diff": 1893.03,
+      "runner_up_value": 10217.83,
+      "diff": 1624.13,
       "is_crushing": false
     },
     "真正的团队核心奉献之神": {
       "winner": "Joker-229161",
-      "winner_value": 19.37,
-      "runner_up": "Probability-11240",
-      "runner_up_value": 16.59,
-      "diff": 2.78,
+      "winner_value": 19.66,
+      "runner_up": "George666-11942",
+      "runner_up_value": 17.09,
+      "diff": 2.57,
       "is_crushing": false
     },
     "传奇刮痧大王": {
       "winner": "Joker-229161",
-      "winner_value": 677.76,
+      "winner_value": 669.99,
       "runner_up": "George666-11942",
-      "runner_up_value": 654.89,
-      "diff": 22.88,
+      "runner_up_value": 635.75,
+      "diff": 34.24,
       "is_crushing": false
     },
     "人头狗": {
@@ -1720,87 +1790,87 @@
     },
     "真·杀意很大": {
       "winner": "Joker-229161",
-      "winner_value": 17.57,
-      "runner_up": "Probability-11240",
-      "runner_up_value": 15.29,
-      "diff": 2.28,
+      "winner_value": 17.67,
+      "runner_up": "George666-11942",
+      "runner_up_value": 16.07,
+      "diff": 1.6,
       "is_crushing": false
     },
     "可能真的要等ELO了": {
       "winner": "Joker-229161",
-      "winner_value": 27,
+      "winner_value": 36,
       "runner_up": "George666-11942",
-      "runner_up_value": 20,
+      "runner_up_value": 29,
       "diff": 7,
-      "is_crushing": true
+      "is_crushing": false
     },
     "应该就没在上班": {
       "winner": "Joker-229161",
-      "winner_value": 30016,
-      "runner_up": "George666-11942",
-      "runner_up_value": 20322,
-      "diff": 9694,
+      "winner_value": 41415,
+      "runner_up": "HarryOtter-11657",
+      "runner_up_value": 29857,
+      "diff": 11558,
       "is_crushing": true
     },
     "英雄池深似大海奖": {
       "winner": "Joker-229161",
-      "winner_value": 9,
+      "winner_value": 11,
       "runner_up": "George666-11942",
       "runner_up_value": 5,
-      "diff": 4,
+      "diff": 6,
       "is_crushing": true
     },
     "绝活哥（最专一）": {
       "winner": "George666-11942",
-      "winner_value": 0.46,
-      "runner_up": "HarryOtter-11657",
-      "runner_up_value": 0.31,
-      "diff": 0.15,
+      "winner_value": 0.41,
+      "runner_up": "DoubleX-11153",
+      "runner_up_value": 0.29,
+      "diff": 0.12,
       "is_crushing": true
     }
   },
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "award_history": {
     "Joker-229161": {
-      "total": 15,
+      "total": 22,
       "awards": {
         "狗运小子（最佳胜率）": 1,
         "最爱回家大王": 1,
-        "伤害确实是打满了大王": 2,
-        "真正的团队核心奉献之神": 2,
-        "传奇刮痧大王": 2,
-        "真·杀意很大": 2,
-        "可能真的要等ELO了": 2,
-        "应该就没在上班": 2,
-        "英雄池深似大海奖": 1
+        "伤害确实是打满了大王": 3,
+        "真正的团队核心奉献之神": 3,
+        "传奇刮痧大王": 3,
+        "真·杀意很大": 3,
+        "可能真的要等ELO了": 3,
+        "应该就没在上班": 3,
+        "英雄池深似大海奖": 2
+      }
+    },
+    "DoubleX-11153": {
+      "total": 6,
+      "awards": {
+        "狗运小子（最佳胜率）": 2,
+        "最爱回家大王": 2,
+        "人头狗": 2
       }
     },
     "Probability-11240": {
-      "total": 3,
+      "total": 4,
       "awards": {
-        "确实是会保活大王": 2,
+        "确实是会保活大王": 3,
         "人头狗": 1
       }
     },
     "HarryOtter-11657": {
-      "total": 3,
+      "total": 4,
       "awards": {
-        "本周小天使": 2,
+        "本周小天使": 3,
         "英雄池深似大海奖": 1
       }
     },
-    "DoubleX-11153": {
+    "George666-11942": {
       "total": 3,
       "awards": {
-        "狗运小子（最佳胜率）": 1,
-        "最爱回家大王": 1,
-        "人头狗": 1
-      }
-    },
-    "George666-11942": {
-      "total": 2,
-      "awards": {
-        "绝活哥（最专一）": 2
+        "绝活哥（最专一）": 3
       }
     }
   }
