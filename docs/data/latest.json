@@ -583,20 +583,7 @@
         }
       ],
       "vods": [],
-      "prs": [
-        {
-          "metric": "kda",
-          "label": "KDA 新高",
-          "value": 3.11,
-          "previous_best": 2.84
-        },
-        {
-          "metric": "elims_10",
-          "label": "场均消灭新高",
-          "value": 16.1,
-          "previous_best": 15.3
-        }
-      ]
+      "prs": []
     },
     {
       "battle_tag": "HarryOtter-11657",
@@ -814,20 +801,7 @@
           "url": "https://www.bilibili.com/video/BV1UYbf6dEZJ/?spm_id_from=333.1387.homepage.video_card.click&vd_source=fb8d61fa3e166e50e3f97c7d3d8fc654"
         }
       ],
-      "prs": [
-        {
-          "metric": "win_rate",
-          "label": "胜率新高",
-          "value": 51.8,
-          "previous_best": 50.0
-        },
-        {
-          "metric": "kda",
-          "label": "KDA 新高",
-          "value": 2.39,
-          "previous_best": 2.08
-        }
-      ]
+      "prs": []
     },
     {
       "battle_tag": "Joker-229161",
@@ -1428,20 +1402,7 @@
         }
       ],
       "vods": [],
-      "prs": [
-        {
-          "metric": "kda",
-          "label": "KDA 新高",
-          "value": 3.16,
-          "previous_best": 2.93
-        },
-        {
-          "metric": "heal_10",
-          "label": "场均治疗新高",
-          "value": 3566.0,
-          "previous_best": 3344.0
-        }
-      ]
+      "prs": []
     },
     {
       "battle_tag": "Probability-11240",
@@ -1829,48 +1790,48 @@
       "is_crushing": true
     }
   },
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "award_history": {
     "Joker-229161": {
-      "total": 22,
+      "total": 29,
       "awards": {
         "狗运小子（最佳胜率）": 1,
         "最爱回家大王": 1,
-        "伤害确实是打满了大王": 3,
-        "真正的团队核心奉献之神": 3,
-        "传奇刮痧大王": 3,
-        "真·杀意很大": 3,
-        "可能真的要等ELO了": 3,
-        "应该就没在上班": 3,
-        "英雄池深似大海奖": 2
+        "伤害确实是打满了大王": 4,
+        "真正的团队核心奉献之神": 4,
+        "传奇刮痧大王": 4,
+        "真·杀意很大": 4,
+        "可能真的要等ELO了": 4,
+        "应该就没在上班": 4,
+        "英雄池深似大海奖": 3
       }
     },
     "DoubleX-11153": {
-      "total": 6,
+      "total": 9,
       "awards": {
-        "狗运小子（最佳胜率）": 2,
-        "最爱回家大王": 2,
-        "人头狗": 2
+        "狗运小子（最佳胜率）": 3,
+        "最爱回家大王": 3,
+        "人头狗": 3
       }
     },
     "Probability-11240": {
-      "total": 4,
+      "total": 5,
       "awards": {
-        "确实是会保活大王": 3,
+        "确实是会保活大王": 4,
         "人头狗": 1
       }
     },
     "HarryOtter-11657": {
-      "total": 4,
+      "total": 5,
       "awards": {
-        "本周小天使": 3,
+        "本周小天使": 4,
         "英雄池深似大海奖": 1
       }
     },
     "George666-11942": {
-      "total": 3,
+      "total": 4,
       "awards": {
-        "绝活哥（最专一）": 3
+        "绝活哥（最专一）": 4
       }
     }
   }
