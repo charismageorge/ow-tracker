@@ -1,0 +1,8 @@
+.git
+.venv
+.pytest_cache
+__pycache__
+*.pyc
+ow_data.db
+docs
+config.json

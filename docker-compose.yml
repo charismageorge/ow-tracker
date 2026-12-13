@@ -1,11 +1,18 @@
 services:
   ow-tracker:
-    image: python:3.11-slim
+    build: .
+    container_name: ow-tracker
+    restart: unless-stopped
     working_dir: /app
+    environment:
+      - TZ=America/Los_Angeles
     volumes:
       - .:/app
     ports:
       - "8000:8000"
-    command: sh -c 'pip install -r requirements.txt && uvicorn main:app --host 0.0.0.0 --port 8000 --reload'
-    restart: unless-stopped
-
+    mem_limit: 512m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
