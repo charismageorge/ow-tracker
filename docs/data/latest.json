@@ -476,20 +476,7 @@
         }
       ],
       "vods": [],
-      "prs": [
-        {
-          "metric": "kda",
-          "label": "KDA 新高",
-          "value": 3.89,
-          "previous_best": 3.72
-        },
-        {
-          "metric": "heal_10",
-          "label": "场均治疗新高",
-          "value": 2984.0,
-          "previous_best": 2909.0
-        }
-      ]
+      "prs": []
     },
     {
       "battle_tag": "BouncyKnight-1179760",
@@ -544,18 +531,18 @@
           },
           "console": null
         },
-        "last_updated_at": 1798802187
+        "last_updated_at": 1798881890
       },
       "has_delta": true,
       "overall": {
-        "time_played": 40245,
-        "wins": 43,
-        "losses": 39,
-        "elims": 839,
-        "assists": 187,
-        "deaths": 458,
-        "damage": 479171,
-        "healing": 235023
+        "time_played": 47590,
+        "wins": 46,
+        "losses": 47,
+        "elims": 1009,
+        "assists": 200,
+        "deaths": 541,
+        "damage": 564530,
+        "healing": 286715
       },
       "role_stats": {
         "tank": {
@@ -567,64 +554,78 @@
           "assists": 0
         },
         "damage": {
-          "time_played": 20599,
-          "elims": 510,
-          "deaths": 264,
-          "damage": 320853,
-          "healing": 11942,
+          "time_played": 24438,
+          "elims": 624,
+          "deaths": 313,
+          "damage": 373380,
+          "healing": 23799,
           "assists": 8
         },
         "support": {
-          "time_played": 19646,
-          "elims": 329,
-          "deaths": 194,
-          "damage": 158318,
-          "healing": 223081,
-          "assists": 179
+          "time_played": 23152,
+          "elims": 385,
+          "deaths": 228,
+          "damage": 191150,
+          "healing": 262916,
+          "assists": 192
         }
       },
       "heroes": [
         {
-          "time_played": 13611,
-          "wins": 17,
-          "losses": 11,
-          "elims": 210,
+          "time_played": 14891,
+          "wins": 14,
+          "losses": 15,
+          "elims": 219,
           "assists": 129,
-          "deaths": 134,
-          "damage": 97779,
-          "healing": 142793,
+          "deaths": 146,
+          "damage": 107816,
+          "healing": 154338,
           "hero": "安娜",
           "hero_en": "ana",
           "role": "support",
-          "win_rate": 0.6071
+          "win_rate": 0.4828
         },
         {
-          "time_played": 12428,
-          "wins": 15,
-          "losses": 11,
-          "elims": 325,
+          "time_played": 13914,
+          "wins": 16,
+          "losses": 12,
+          "elims": 364,
           "assists": 0,
-          "deaths": 163,
-          "damage": 173072,
-          "healing": 8647,
+          "deaths": 183,
+          "damage": 191800,
+          "healing": 9582,
           "hero": "安然",
           "hero_en": "anran",
           "role": "damage",
-          "win_rate": 0.5769
+          "win_rate": 0.5714
         },
         {
-          "time_played": 3463,
-          "wins": 3,
-          "losses": 3,
-          "elims": 85,
+          "time_played": 4627,
+          "wins": 4,
+          "losses": 4,
+          "elims": 115,
           "assists": 0,
-          "deaths": 47,
-          "damage": 43408,
-          "healing": 1211,
+          "deaths": 64,
+          "damage": 58994,
+          "healing": 1611,
           "hero": "斩仇",
           "hero_en": "vendetta",
           "role": "damage",
           "win_rate": 0.5
+        },
+        {
+          "time_played": 4510,
+          "wins": 5,
+          "losses": 4,
+          "elims": 98,
+          "assists": 28,
+          "deaths": 40,
+          "damage": 41956,
+          "healing": 58267,
+          "hero": "雾子",
+          "hero_en": "kiriko",
+          "role": "support",
+          "win_rate": 0.5556
         },
         {
           "time_played": 2476,
@@ -641,27 +642,13 @@
           "win_rate": 0.2
         },
         {
-          "time_played": 2284,
-          "wins": 3,
-          "losses": 2,
-          "elims": 51,
-          "assists": 15,
-          "deaths": 18,
-          "damage": 19161,
-          "healing": 29977,
-          "hero": "雾子",
-          "hero_en": "kiriko",
-          "role": "support",
-          "win_rate": 0.6
-        },
-        {
-          "time_played": 1312,
+          "time_played": 1397,
           "wins": 1,
           "losses": 2,
           "elims": 22,
           "assists": 0,
-          "deaths": 16,
-          "damage": 25398,
+          "deaths": 18,
+          "damage": 26006,
           "healing": 50,
           "hero": "弗雷娅",
           "hero_en": "freja",
@@ -681,6 +668,20 @@
           "hero_en": "zenyatta",
           "role": "support",
           "win_rate": 0.0
+        },
+        {
+          "time_played": 882,
+          "wins": 1,
+          "losses": 1,
+          "elims": 21,
+          "assists": 0,
+          "deaths": 14,
+          "damage": 10491,
+          "healing": 150,
+          "hero": "回声",
+          "hero_en": "echo",
+          "role": "damage",
+          "win_rate": 0.5
         },
         {
           "time_played": 874,
@@ -711,6 +712,20 @@
           "win_rate": 1.0
         },
         {
+          "time_played": 642,
+          "wins": 0,
+          "losses": 1,
+          "elims": 16,
+          "assists": 0,
+          "deaths": 9,
+          "damage": 14197,
+          "healing": 0,
+          "hero": "法鸡",
+          "hero_en": "pharah",
+          "role": "damage",
+          "win_rate": 0.0
+        },
+        {
           "time_played": 625,
           "wins": 0,
           "losses": 1,
@@ -725,32 +740,18 @@
           "win_rate": 0.0
         },
         {
-          "time_played": 487,
-          "wins": 0,
-          "losses": 1,
-          "elims": 4,
+          "time_played": 547,
+          "wins": 1,
+          "losses": 0,
+          "elims": 20,
           "assists": 0,
-          "deaths": 9,
-          "damage": 5338,
-          "healing": 0,
-          "hero": "回声",
-          "hero_en": "echo",
+          "deaths": 4,
+          "damage": 7839,
+          "healing": 10372,
+          "hero": "瑞希",
+          "hero_en": "mizuki",
           "role": "damage",
-          "win_rate": 0.0
-        },
-        {
-          "time_played": 480,
-          "wins": 0,
-          "losses": 1,
-          "elims": 8,
-          "assists": 0,
-          "deaths": 8,
-          "damage": 9584,
-          "healing": 0,
-          "hero": "法鸡",
-          "hero_en": "pharah",
-          "role": "damage",
-          "win_rate": 0.0
+          "win_rate": 1.0
         },
         {
           "time_played": 88,
@@ -1713,10 +1714,10 @@
   ],
   "awards": {
     "狗运小子（最佳胜率）": {
-      "winner": "DoubleX-11153",
-      "winner_value": 0.52,
-      "runner_up": "HarryOtter-11657",
-      "runner_up_value": 0.51,
+      "winner": "HarryOtter-11657",
+      "winner_value": 0.51,
+      "runner_up": "BB8-11736",
+      "runner_up_value": 0.5,
       "diff": 0.01,
       "is_crushing": false
     },
@@ -1730,10 +1731,10 @@
     },
     "最爱回家大王": {
       "winner": "DoubleX-11153",
-      "winner_value": 6.83,
+      "winner_value": 6.82,
       "runner_up": "HarryOtter-11657",
       "runner_up_value": 5.9,
-      "diff": 0.93,
+      "diff": 0.92,
       "is_crushing": false
     },
     "本周小天使": {
@@ -1770,10 +1771,10 @@
     },
     "人头狗": {
       "winner": "DoubleX-11153",
-      "winner_value": 571.12,
+      "winner_value": 559.49,
       "runner_up": "Joker-229161",
       "runner_up_value": 605.52,
-      "diff": 34.4,
+      "diff": 46.02,
       "is_crushing": false
     },
     "真·杀意很大": {
@@ -1786,19 +1787,19 @@
     },
     "可能真的要等ELO了": {
       "winner": "DoubleX-11153",
-      "winner_value": 39,
+      "winner_value": 47,
       "runner_up": "HarryOtter-11657",
       "runner_up_value": 33,
-      "diff": 6,
-      "is_crushing": false
+      "diff": 14,
+      "is_crushing": true
     },
     "应该就没在上班": {
       "winner": "DoubleX-11153",
-      "winner_value": 40245,
+      "winner_value": 47590,
       "runner_up": "HarryOtter-11657",
       "runner_up_value": 35299,
-      "diff": 4946,
-      "is_crushing": false
+      "diff": 12291,
+      "is_crushing": true
     },
     "英雄池深似大海奖": {
       "winner": "DoubleX-11153",
@@ -1817,10 +1818,10 @@
       "is_crushing": false
     }
   },
-  "generated_at": "2027-01-01",
+  "generated_at": "2027-01-02",
   "award_history": {
     "Joker-229161": {
-      "total": 128,
+      "total": 129,
       "awards": {
         "狗运小子（最佳胜率）": 1,
         "最爱回家大王": 1,
@@ -1831,33 +1832,33 @@
         "可能真的要等ELO了": 9,
         "应该就没在上班": 9,
         "英雄池深似大海奖": 14,
-        "本周小天使": 15,
+        "本周小天使": 16,
         "确实是会保活大王": 15,
         "人头狗": 6
       }
     },
     "DoubleX-11153": {
-      "total": 74,
+      "total": 79,
       "awards": {
         "狗运小子（最佳胜率）": 13,
-        "最爱回家大王": 22,
-        "人头狗": 16,
+        "最爱回家大王": 23,
+        "人头狗": 17,
         "绝活哥（最专一）": 13,
-        "可能真的要等ELO了": 2,
-        "应该就没在上班": 5,
+        "可能真的要等ELO了": 3,
+        "应该就没在上班": 6,
         "本周小天使": 1,
-        "英雄池深似大海奖": 2
+        "英雄池深似大海奖": 3
       }
     },
     "BB8-11736": {
-      "total": 47,
+      "total": 50,
       "awards": {
         "狗运小子（最佳胜率）": 3,
-        "真·杀意很大": 8,
-        "真正的团队核心奉献之神": 3,
+        "真·杀意很大": 9,
+        "真正的团队核心奉献之神": 4,
         "人头狗": 2,
         "传奇刮痧大王": 6,
-        "伤害确实是打满了大王": 5,
+        "伤害确实是打满了大王": 6,
         "可能真的要等ELO了": 7,
         "英雄池深似大海奖": 8,
         "应该就没在上班": 4,
@@ -1865,14 +1866,14 @@
       }
     },
     "George666-11942": {
-      "total": 44,
+      "total": 47,
       "awards": {
-        "绝活哥（最专一）": 13,
-        "确实是会保活大王": 6,
+        "绝活哥（最专一）": 14,
+        "确实是会保活大王": 7,
         "可能真的要等ELO了": 3,
         "应该就没在上班": 2,
         "英雄池深似大海奖": 2,
-        "传奇刮痧大王": 9,
+        "传奇刮痧大王": 10,
         "人头狗": 1,
         "狗运小子（最佳胜率）": 6,
         "本周小天使": 1,
@@ -1880,7 +1881,7 @@
       }
     },
     "HarryOtter-11657": {
-      "total": 38,
+      "total": 39,
       "awards": {
         "本周小天使": 11,
         "英雄池深似大海奖": 1,
@@ -1889,7 +1890,8 @@
         "传奇刮痧大王": 3,
         "最爱回家大王": 5,
         "伤害确实是打满了大王": 1,
-        "绝活哥（最专一）": 2
+        "绝活哥（最专一）": 2,
+        "狗运小子（最佳胜率）": 1
       }
     },
     "Probability-11240": {
